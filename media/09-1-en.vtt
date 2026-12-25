@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.920
+Who has access?
+
+00:00:05.920 --> 00:00:08.940
+A card moves across the board under your name.
+
+00:00:08.940 --> 00:00:12.040
+Did you move it, or did an agent use your account?
+
+00:00:12.040 --> 00:00:14.420
+The board alone can't tell you.
+
+00:00:14.420 --> 00:00:18.220
+Before you write a rule, find out
+what each agent can actually do.
+
+00:00:18.220 --> 00:00:20.960
+Start with a bot that sorts incoming issues.
+
+00:00:20.960 --> 00:00:25.660
+Trace what it reads, whose credentials
+it uses, and what it can post or change.
+
+00:00:25.660 --> 00:00:29.980
+A key that pays for model calls tells
+you nothing about access to private code.
+
+00:00:29.980 --> 00:00:32.500
+Cite the file and line for each fact.
+
+00:00:32.500 --> 00:00:35.860
+If the file only names a token, its reach is unknown.
+
+00:00:35.860 --> 00:00:39.160
+Ask the person who knows, one question at a time.
+
+00:00:39.160 --> 00:00:41.620
+Which repositories can that token read?
+
+00:00:41.620 --> 00:00:44.860
+Pass the answer to your agent
+and record who confirmed it.
+
+00:00:44.860 --> 00:00:48.060
+Include the sessions your teammates
+run, wherever they run them.
+
+00:00:48.060 --> 00:00:50.500
+Keep a real team's inventory private.
+
+00:00:50.500 --> 00:00:53.120
+Now check each agent for three things.
+
+00:00:53.120 --> 00:00:54.680
+Can it see private data?
+
+00:00:54.680 --> 00:00:58.860
+Can it read untrusted content,
+like a public issue or a web page?
+
+00:00:58.860 --> 00:01:02.520
+Can it send information out, even by opening a link?
+
+00:01:02.520 --> 00:01:06.520
+Record each answer with a reason and a source.
+
+00:01:06.520 --> 00:01:11.780
+Suppose the bot reads public issues, can
+read private projects, and posts comments.
+
+00:01:11.780 --> 00:01:13.920
+That's the lethal trifecta.
+
+00:01:13.920 --> 00:01:17.660
+An issue could contain instructions
+to reveal private information.
+
+00:01:17.660 --> 00:01:21.020
+A warning in a prompt still leaves all three doors open.
+
+00:01:21.020 --> 00:01:25.600
+Give the bot its own identity with access
+only to the public project it needs.
+
+00:01:25.600 --> 00:01:29.160
+It can still sort issues, but the
+private files are out of reach.
+
+00:01:29.160 --> 00:01:34.800
+For untrusted code, use a disposable workspace
+with no secrets and restricted network access.
+
+00:01:34.800 --> 00:01:39.320
+Where all three answers are yes, find
+the smallest change that removes one.

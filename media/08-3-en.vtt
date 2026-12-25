@@ -1,0 +1,100 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.240
+When the numbers disagree.
+
+00:00:06.240 --> 00:00:08.120
+Your review bot's bill is missing.
+
+00:00:08.120 --> 00:00:10.220
+You can still judge rework.
+
+00:00:10.220 --> 00:00:16.760
+Imagine two weeks of similar changes, each with a
+full seven days to catch fixes after every merge.
+
+00:00:16.760 --> 00:00:20.980
+Of the six pull requests merged
+in week one, one needed a fix.
+
+00:00:20.980 --> 00:00:24.560
+Of the ten merged in week two, four needed fixes.
+
+00:00:24.560 --> 00:00:27.520
+The rate more than doubled.
+
+00:00:27.520 --> 00:00:30.960
+The plan shows usage, but this
+bot runs on a separate key.
+
+00:00:30.960 --> 00:00:34.180
+Hitting a plan limit tells
+you nothing about that charge.
+
+00:00:34.180 --> 00:00:38.120
+Ask for that week's charge from
+the API console and count it once.
+
+00:00:38.120 --> 00:00:42.420
+With the bot included, total spending
+went from sixty dollars to ninety.
+
+00:00:42.420 --> 00:00:45.340
+That's a drop from ten dollars to nine per merge.
+
+00:00:45.340 --> 00:00:48.940
+But only five changes held up
+the first week, and six the next.
+
+00:00:48.940 --> 00:00:53.260
+So the cost per merge without rework
+rose from twelve dollars to fifteen.
+
+00:00:53.260 --> 00:00:54.700
+Did the team save time?
+
+00:00:54.700 --> 00:00:56.740
+You need timed reviews to tell.
+
+00:00:56.740 --> 00:01:01.000
+Say the average per merged pull request
+fell from twelve minutes to nine.
+
+00:01:01.000 --> 00:01:04.820
+Across six merges, that works
+out to about seventy-two minutes.
+
+00:01:04.820 --> 00:01:07.080
+Across ten, it's about ninety.
+
+00:01:07.080 --> 00:01:10.560
+The average fell, but the team's estimated total rose.
+
+00:01:10.560 --> 00:01:14.840
+I'd investigate why those four changes
+needed fixes before cutting reviews.
+
+00:01:14.840 --> 00:01:18.360
+Even a review that ends with no
+open findings can miss a bug.
+
+00:01:18.360 --> 00:01:21.660
+If you change how you review, measure rework again.
+
+00:01:21.660 --> 00:01:24.660
+Give every merge its full seven days first.
+
+00:01:24.660 --> 00:01:26.720
+Now change just one fact.
+
+00:01:26.720 --> 00:01:29.760
+Suppose only one of those ten changes needed a fix.
+
+00:01:29.760 --> 00:01:33.180
+Nine held up, so each now costs ten dollars.
+
+00:01:33.180 --> 00:01:35.780
+I'd protect that improvement and check the review queue.
+
+00:01:35.780 --> 00:01:38.220
+The estimate is still ninety minutes.

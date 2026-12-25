@@ -1,0 +1,69 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.760
+Your correction log
+
+00:00:05.760 --> 00:00:11.820
+In lab 2, you implement S3, shelf stats,
+with one agent and the full cycle.
+
+00:00:11.820 --> 00:00:13.420
+S3 looks trivial:
+
+00:00:13.420 --> 00:00:15.200
+four lines of counts.
+
+00:00:15.200 --> 00:00:16.340
+It isn't.
+
+00:00:16.340 --> 00:00:19.360
+It leaves decisions open that are easy to miss.
+
+00:00:19.360 --> 00:00:23.920
+The point is to find them in the
+conversation, not in the diff.
+
+00:00:23.920 --> 00:00:27.980
+Open one session, and use the strongest model you have.
+
+00:00:27.980 --> 00:00:33.740
+A weaker model's mistakes cost your
+attention, the scarcest resource you have.
+
+00:00:33.740 --> 00:00:36.300
+While you work, keep a correction log:
+
+00:00:36.300 --> 00:00:39.520
+one line every time you have to correct the agent.
+
+00:00:39.520 --> 00:00:44.860
+The pull request is the visible result,
+but the log is the real output of this lab.
+
+00:00:44.860 --> 00:00:47.460
+Each correction tells you something was missing:
+
+00:00:47.460 --> 00:00:50.540
+context the agent couldn't
+know, a check it could have run,
+
+00:00:50.540 --> 00:00:55.720
+a decision nobody had made, an instruction
+it ignored, or a plain mistake.
+
+00:00:55.720 --> 00:00:57.680
+Then note what would have prevented it:
+
+00:00:57.680 --> 00:01:01.280
+a line in your instruction file,
+a check the agent runs itself,
+
+00:01:01.280 --> 00:01:07.280
+a better question in the conversation, or
+nothing, because it was a genuine judgment call.
+
+00:01:07.280 --> 00:01:11.680
+At the end, look at where most corrections happened.
+
+00:01:11.680 --> 00:01:15.440
+The earlier a correction happens, the cheaper it is.

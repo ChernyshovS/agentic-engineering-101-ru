@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.320
+When should review stop?
+
+00:00:06.320 --> 00:00:13.180
+Stop the fix loop when the number of high-priority
+findings stops falling or most findings are derivative.
+
+00:00:13.180 --> 00:00:16.060
+Derivative findings include repeated requests,
+
+00:00:16.060 --> 00:00:21.000
+side effects of earlier fixes, and
+product questions disguised as bugs.
+
+00:00:21.000 --> 00:00:25.460
+After each round, record the lines
+added plus the lines deleted.
+
+00:00:25.460 --> 00:00:32.020
+Across both reviews, count blockers and other
+problems that must be fixed in this pull request.
+
+00:00:32.020 --> 00:00:34.720
+Give both reviewers the previous ledger.
+
+00:00:34.720 --> 00:00:38.620
+Ask them to reopen decisions only with new evidence.
+
+00:00:38.620 --> 00:00:41.820
+Separate newly discovered flaws
+in the original change from
+
+00:00:41.820 --> 00:00:45.960
+problems caused by a fix or old requests in new words.
+
+00:00:45.960 --> 00:00:52.740
+If a reviewer reports the same ID reuse problem in
+different words, reply with the existing issue link.
+
+00:00:52.740 --> 00:00:55.820
+Repair any real regression your fix caused.
+
+00:00:55.820 --> 00:00:59.220
+If the count fell and derivative
+findings don’t dominate,
+
+00:00:59.220 --> 00:01:03.540
+group any remaining required
+fixes, test, and push once more.
+
+00:01:03.540 --> 00:01:08.420
+Suppose the high-priority count drops
+from three to one, then rises to two.
+
+00:01:08.420 --> 00:01:10.180
+Stop pushing changes.
+
+00:01:10.180 --> 00:01:13.380
+Ask what would break for a user if you merged today.
+
+00:01:13.380 --> 00:01:17.020
+Post the final ledger and add
+any deferrals to the same issue.
+
+00:01:17.020 --> 00:01:20.400
+Explain each decision in its thread and resolve it.
+
+00:01:20.400 --> 00:01:25.080
+Confirm that no security finding was
+discarded and no thread remains open.
+
+00:01:25.080 --> 00:01:31.740
+Read the intent and ledger, then check the size,
+changed files, new dependencies, and deleted tests.
+
+00:01:31.740 --> 00:01:36.260
+Read rewritten tests and critical
+operations like deletion line by line.
+
+00:01:36.260 --> 00:01:40.700
+For ordinary logic, read the tests and
+risky functions and sample the rest.
+
+00:01:40.700 --> 00:01:47.160
+If the change looks oversized, ask for a simpler version
+that preserves behavior and passes the same tests.
+
+00:01:47.160 --> 00:01:49.540
+Make the merge decision yourself.
+
+00:01:49.540 --> 00:01:53.060
+If you hold back, explain why on the pull request.

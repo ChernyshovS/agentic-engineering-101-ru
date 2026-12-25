@@ -1,0 +1,131 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.680
+What are we doing now?
+
+00:00:05.680 --> 00:00:07.740
+“What were we doing on search?”
+
+00:00:07.740 --> 00:00:11.920
+should be a ten-second question,
+for you and for a new session.
+
+00:00:11.920 --> 00:00:16.700
+The answer lives in ACTIVE, the one
+knowledge base file every session loads.
+
+00:00:16.700 --> 00:00:18.260
+It doesn't copy the backlog:
+
+00:00:18.260 --> 00:00:19.800
+it links to it.
+
+00:00:19.800 --> 00:00:22.660
+Your instruction file says to read it first.
+
+00:00:22.660 --> 00:00:30.140
+To make sure it loads, import it in Claude Code, or, in
+any tool, have a hook print it when the session starts.
+
+00:00:30.140 --> 00:00:32.760
+It's an index, not a log.
+
+00:00:32.760 --> 00:00:36.000
+One row per track, each line of work in flight:
+
+00:00:36.000 --> 00:00:40.420
+its issue, its pull request,
+its state, and its next gate.
+
+00:00:40.420 --> 00:00:43.960
+Built from the issues and pull
+requests that really exist.
+
+00:00:43.960 --> 00:00:49.740
+The next gate is what has to happen before the track
+moves on, like a human review of the migration.
+
+00:00:49.740 --> 00:00:50.820
+Around the table:
+
+00:00:50.820 --> 00:00:54.440
+the current objective, the
+next step, and what's blocked.
+
+00:00:54.440 --> 00:00:56.080
+Everything else is a link:
+
+00:00:56.080 --> 00:00:59.960
+to the issue, the pull request, the decision.
+
+00:00:59.960 --> 00:01:02.980
+When a track moves, rewrite its row.
+
+00:01:02.980 --> 00:01:04.720
+Never append.
+
+00:01:04.720 --> 00:01:06.620
+“Monday, started.
+
+00:01:06.620 --> 00:01:08.760
+Tuesday, CI red.
+
+00:01:08.760 --> 00:01:11.380
+Wednesday, fourteen review comments.”
+
+00:01:11.380 --> 00:01:15.520
+That's a diary, and nobody can scan it, human or agent.
+
+00:01:15.520 --> 00:01:17.380
+“Fixing review findings.
+
+00:01:17.380 --> 00:01:18.140
+Next gate:
+
+00:01:18.140 --> 00:01:20.120
+re-review after push.”
+
+00:01:20.120 --> 00:01:21.540
+That's a state.
+
+00:01:21.540 --> 00:01:25.080
+CI counts and commit hashes belong in the pull request.
+
+00:01:25.080 --> 00:01:28.400
+When the track ships, delete the row.
+
+00:01:28.400 --> 00:01:30.740
+Keep it under a hundred lines.
+
+00:01:30.740 --> 00:01:34.320
+Every session loads it, so every line costs.
+
+00:01:34.320 --> 00:01:38.220
+Even with a limit, rows slowly turn back into logs.
+
+00:01:38.220 --> 00:01:43.380
+Every week or two, reread it and have
+the agent rewrite the ones that did.
+
+00:01:43.380 --> 00:01:46.840
+With it loaded, your next message can be a decision.
+
+00:01:46.840 --> 00:01:48.800
+On the search track, for example:
+
+00:01:48.800 --> 00:01:52.720
+“go with Postgres full-text, record it.”
+
+00:01:52.720 --> 00:01:56.500
+So don't start with “continue with the export work”.
+
+00:01:56.500 --> 00:02:00.220
+Ask the agent to read ACTIVE and
+what the export row links to,
+
+00:02:00.220 --> 00:02:04.880
+and tell you the objective, the next
+step, the blocker and the open decision.
+
+00:02:04.880 --> 00:02:06.040
+Then wait.

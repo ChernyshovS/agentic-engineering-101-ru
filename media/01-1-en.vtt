@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.640
+What agentic engineering is
+
+00:00:06.640 --> 00:00:09.860
+There are three ways to work with a coding agent.
+
+00:00:09.860 --> 00:00:11.020
+Autocomplete:
+
+00:00:11.020 --> 00:00:13.920
+you write the code, with suggestions.
+
+00:00:13.920 --> 00:00:16.440
+Memory lives in your head.
+
+00:00:16.440 --> 00:00:17.520
+Chatbot:
+
+00:00:17.520 --> 00:00:21.220
+the agent writes the code, one request at a time.
+
+00:00:21.220 --> 00:00:24.320
+You prompt, wait and read diffs.
+
+00:00:24.320 --> 00:00:27.420
+Memory lives in the chat, until you close it.
+
+00:00:27.420 --> 00:00:29.980
+You become the bottleneck.
+
+00:00:29.980 --> 00:00:31.060
+System:
+
+00:00:31.060 --> 00:00:34.400
+agents write the code, on several tracks at once.
+
+00:00:34.400 --> 00:00:38.220
+The agent verifies first, with checks you designed.
+
+00:00:38.220 --> 00:00:43.060
+Memory lives in files in the
+repository that every session loads.
+
+00:00:43.060 --> 00:00:45.100
+That third way has a name:
+
+00:00:45.100 --> 00:00:47.200
+agentic engineering.
+
+00:00:47.200 --> 00:00:51.400
+Agents write most of the code, and
+humans design the system around them:
+
+00:00:51.400 --> 00:00:54.960
+the context agents work with, how work is decomposed,
+
+00:00:54.960 --> 00:00:59.660
+how results are verified and reviewed,
+and which decisions stay human.
+
+00:00:59.660 --> 00:01:02.360
+It doesn't say how many agents you run.
+
+00:01:02.360 --> 00:01:06.260
+One well-run agent is already agentic engineering.
+
+00:01:06.260 --> 00:01:08.960
+And it doesn't say you stop reading code.
+
+00:01:08.960 --> 00:01:13.520
+You decide, by risk, what deserves your reading.
+
+00:01:13.520 --> 00:01:15.740
+It isn't vibe coding.
+
+00:01:15.740 --> 00:01:18.860
+DHH gives the sharpest definition we know:
+
+00:01:18.860 --> 00:01:21.400
+“You do not look at the implementation.
+
+00:01:21.400 --> 00:01:25.780
+That, to me, is what separates
+vibe coding from programming.”
+
+00:01:25.780 --> 00:01:31.360
+In agentic engineering, you decide how each
+change gets checked before you trust it.
+
+00:01:31.360 --> 00:01:32.880
+In Karpathy's words:
+
+00:01:32.880 --> 00:01:38.560
+“Agentic engineering is about preserving
+the quality bar of professional software.”
+
+00:01:38.560 --> 00:01:42.580
+The line that matters is not
+how much code the agent writes.
+
+00:01:42.580 --> 00:01:46.280
+It is whether someone designed
+a way to trust the result.
+
+00:01:46.280 --> 00:01:49.400
+In a line Karpathy quotes and keeps returning to:
+
+00:01:49.400 --> 00:01:53.720
+“You can outsource your thinking, but
+you can't outsource your understanding.”

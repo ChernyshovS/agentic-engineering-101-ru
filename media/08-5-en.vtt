@@ -1,0 +1,111 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.080
+Where do tokens go?
+
+00:00:06.080 --> 00:00:08.700
+A session stayed open all day.
+
+00:00:08.700 --> 00:00:10.200
+Was that wasteful?
+
+00:00:10.200 --> 00:00:13.380
+If it helped you make a hard decision, maybe not.
+
+00:00:13.380 --> 00:00:18.720
+Each request carries the conversation with
+it, so start fresh for unrelated work.
+
+00:00:18.720 --> 00:00:22.700
+A token sink is spending that
+buys you little useful work.
+
+00:00:22.700 --> 00:00:25.260
+How can you spot one?
+
+00:00:25.260 --> 00:00:28.200
+Start with your largest merged pull requests.
+
+00:00:28.200 --> 00:00:31.300
+Count reviews on each and look at what changed.
+
+00:00:31.300 --> 00:00:37.600
+If the diff keeps growing while serious findings
+stay flat, check for work outside the original goal.
+
+00:00:37.600 --> 00:00:41.740
+Write down the original intent
+and use it to decide when to stop.
+
+00:00:41.740 --> 00:00:45.100
+Check the review count again next week.
+
+00:00:45.100 --> 00:00:47.240
+Or open a fresh session.
+
+00:00:47.240 --> 00:00:50.580
+How much context is already used before you type?
+
+00:00:50.580 --> 00:00:54.000
+Count the lines in the
+instructions that load every time.
+
+00:00:54.000 --> 00:00:59.020
+If most cover special cases, keep a
+short map and load details when needed.
+
+00:00:59.020 --> 00:01:02.380
+Measure that starting context again.
+
+00:01:02.380 --> 00:01:05.720
+What if usage jumps every time the tests pass?
+
+00:01:05.720 --> 00:01:09.460
+Count the lines the tests print
+before and after a filter.
+
+00:01:09.460 --> 00:01:13.280
+Print one line on success and
+the full reason on failure.
+
+00:01:13.280 --> 00:01:17.120
+You shouldn't have to read the whole log yourself.
+
+00:01:17.120 --> 00:01:19.340
+Tempted to switch to a cheaper model?
+
+00:01:19.340 --> 00:01:23.400
+Use the same real issues, prompt and tests for both.
+
+00:01:23.400 --> 00:01:27.300
+Compare pass rates, corrections
+and what reviewers found.
+
+00:01:27.300 --> 00:01:31.920
+Count all tokens, including
+retries, and compare elapsed time.
+
+00:01:31.920 --> 00:01:36.080
+Check for edited tests or hardcoded answers.
+
+00:01:36.080 --> 00:01:39.500
+Pick three sources of waste
+you can back up with numbers.
+
+00:01:39.500 --> 00:01:44.280
+For each, record the number, one change
+and what you'll measure next week.
+
+00:01:44.280 --> 00:01:47.140
+Say what you'd change first and what you'd keep.
+
+00:01:47.140 --> 00:01:48.880
+Give a number for each.
+
+00:01:48.880 --> 00:01:53.900
+Try one change at a time for at least
+two weeks and track your own minutes too.
+
+00:01:53.900 --> 00:01:58.060
+Saving tokens by doing the agent's
+work yourself is a bad trade.

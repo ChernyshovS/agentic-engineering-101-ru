@@ -1,0 +1,158 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.960
+Rules in code, not in prose.
+
+00:00:06.960 --> 00:00:09.040
+You write in your instruction file:
+
+00:00:09.040 --> 00:00:11.660
+“Run the tests before you finish.”
+
+00:00:11.660 --> 00:00:15.640
+Deep into a long session, the
+agent can still miss that line.
+
+00:00:15.640 --> 00:00:17.620
+Prose is advice.
+
+00:00:17.620 --> 00:00:19.680
+So don't add more prose.
+
+00:00:19.680 --> 00:00:23.840
+A rule the agent misses twice moves into code.
+
+00:00:23.840 --> 00:00:25.420
+Think of a ladder.
+
+00:00:25.420 --> 00:00:29.160
+Each step costs more to build, and guarantees more.
+
+00:00:29.160 --> 00:00:31.980
+A prompt holds for this turn, maybe.
+
+00:00:31.980 --> 00:00:36.080
+The instruction file is read every
+session, and usually followed.
+
+00:00:36.080 --> 00:00:41.660
+A hook is a script the agent tool runs on
+its own, at a fixed moment, every time.
+
+00:00:41.660 --> 00:00:44.320
+A check in CI stops the merge.
+
+00:00:44.320 --> 00:00:49.460
+And a protected branch on the server
+holds even if everything else is bypassed.
+
+00:00:49.460 --> 00:00:51.620
+Only guard what a script can decide:
+
+00:00:51.620 --> 00:00:55.640
+formats, forbidden commands, tests that must pass.
+
+00:00:55.640 --> 00:00:58.880
+Not whether your prose is still true.
+
+00:00:58.880 --> 00:01:02.860
+A Stop hook runs when the
+agent tries to finish its turn.
+
+00:01:02.860 --> 00:01:07.040
+You register it in the project's
+settings, committed for the whole team.
+
+00:01:07.040 --> 00:01:11.300
+If your script exits with code
+two, the agent can't stop yet.
+
+00:01:11.300 --> 00:01:15.440
+It reads your script's error output
+as the reason, and keeps working.
+
+00:01:15.440 --> 00:01:18.060
+With code one, it stops anyway.
+
+00:01:18.060 --> 00:01:21.100
+Send back only the last lines of the test output:
+
+00:01:21.100 --> 00:01:24.200
+every line costs tokens on every retry.
+
+00:01:24.200 --> 00:01:25.400
+And keep it fast:
+
+00:01:25.400 --> 00:01:27.940
+it runs at the end of every turn.
+
+00:01:27.940 --> 00:01:29.300
+And plan a way out:
+
+00:01:29.300 --> 00:01:32.840
+Claude Code ends the turn after eight blocks in a row.
+
+00:01:32.840 --> 00:01:37.920
+Codex documents no such limit, so
+there your script needs its own.
+
+00:01:37.920 --> 00:01:42.700
+The agent reads that error output
+and acts on it, so it's a prompt.
+
+00:01:42.700 --> 00:01:46.920
+Say what broke, why the rule exists, and how to fix it.
+
+00:01:46.920 --> 00:01:50.020
+“Validation failed” makes the agent guess.
+
+00:01:50.020 --> 00:01:51.220
+A good one says:
+
+00:01:51.220 --> 00:01:54.200
+the tests fail, so you can't finish yet.
+
+00:01:54.200 --> 00:01:57.280
+Fix the code, not the tests.
+
+00:01:57.280 --> 00:02:00.780
+Before you trust the hook, see it block once.
+
+00:02:00.780 --> 00:02:05.300
+A wrong path, or a script that
+isn't executable, and it fails open:
+
+00:02:05.300 --> 00:02:08.120
+the agent stops as if nothing were wrong.
+
+00:02:08.120 --> 00:02:09.400
+Test it yourself:
+
+00:02:09.400 --> 00:02:14.100
+send it a fake stop event, the small
+JSON message the agent tool sends.
+
+00:02:14.100 --> 00:02:17.000
+With a failing test, it must block.
+
+00:02:17.000 --> 00:02:21.200
+With every test passing, it must stay silent.
+
+00:02:21.200 --> 00:02:24.240
+Now that line from your instruction file is code:
+
+00:02:24.240 --> 00:02:30.880
+if the agent skips the tests, the hook runs them
+anyway, and if they fail, sends it back to work.
+
+00:02:30.880 --> 00:02:33.920
+When the tests finally pass, read the diff:
+
+00:02:33.920 --> 00:02:37.680
+did the agent change the code, or the tests?
+
+00:02:37.680 --> 00:02:39.420
+Prose advises.
+
+00:02:39.420 --> 00:02:42.300
+A tested hook runs, every time.

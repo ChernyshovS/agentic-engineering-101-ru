@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.000
+Tests that can fail.
+
+00:00:06.000 --> 00:00:11.360
+A test that passes with or without
+your change checks nothing.
+
+00:00:11.360 --> 00:00:15.600
+So have the agent write the test
+first, run it, and see it fail:
+
+00:00:15.600 --> 00:00:16.620
+red.
+
+00:00:16.620 --> 00:00:18.660
+It has to fail for the right reason:
+
+00:00:18.660 --> 00:00:21.880
+the behavior is missing, not a typo in the test.
+
+00:00:21.880 --> 00:00:24.880
+Then it changes the code until the test passes:
+
+00:00:24.880 --> 00:00:25.780
+green.
+
+00:00:25.780 --> 00:00:27.940
+Those tests are the specification:
+
+00:00:27.940 --> 00:00:31.520
+they say what done means, before the change exists.
+
+00:00:31.520 --> 00:00:33.760
+One short line in your prompt is enough:
+
+00:00:33.760 --> 00:00:36.380
+use red/green TDD.
+
+00:00:36.380 --> 00:00:40.420
+For exploratory UI work, ask for
+the tests right after the change,
+
+00:00:40.420 --> 00:00:45.020
+in the same session, while the
+context still holds the intent.
+
+00:00:45.020 --> 00:00:49.240
+Either way, take the code change
+back out, and keep the new tests.
+
+00:00:49.240 --> 00:00:51.240
+Take out any files it added too:
+
+00:00:51.240 --> 00:00:54.020
+one left behind can keep the tests green.
+
+00:00:54.020 --> 00:00:55.080
+Run them.
+
+00:00:55.080 --> 00:00:56.540
+They should fail.
+
+00:00:56.540 --> 00:00:59.660
+Put the change back, and they pass.
+
+00:00:59.660 --> 00:01:02.260
+And verification only gets tighter:
+
+00:01:02.260 --> 00:01:06.520
+when a test and the code disagree,
+the code is what changes.
+
+00:01:06.520 --> 00:01:09.400
+An agent under pressure will find ways around it:
+
+00:01:09.400 --> 00:01:13.020
+skip the test, weaken the assertion, delete it.
+
+00:01:13.020 --> 00:01:16.840
+So read a rewritten test more carefully than a new one.
+
+00:01:16.840 --> 00:01:18.800
+Write it in your instruction file:
+
+00:01:18.800 --> 00:01:21.340
+never weaken a test to get green.
+
+00:01:21.340 --> 00:01:24.600
+If one looks wrong, stop and explain why.
+
+00:01:24.600 --> 00:01:29.080
+Then you decide, in a separate
+change, with a written reason.
+
+00:01:29.080 --> 00:01:31.880
+Fix the code, not the test.

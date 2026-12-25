@@ -1,0 +1,68 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.080
+Would you accept this change?
+
+00:00:06.080 --> 00:00:09.720
+A new teammate submits an AI-assisted fix for sign-in.
+
+00:00:09.720 --> 00:00:12.460
+Start with the project's contribution policy.
+
+00:00:12.460 --> 00:00:17.440
+A project like QEMU may decline generated
+code over doubts about its origin.
+
+00:00:17.440 --> 00:00:22.720
+Another may accept it when a person reviews the
+work, takes responsibility and discloses the help.
+
+00:00:22.720 --> 00:00:25.180
+Consider what the Linux kernel asks for.
+
+00:00:25.180 --> 00:00:27.260
+Assisted-by credits the agent.
+
+00:00:27.260 --> 00:00:31.340
+Only a person can add Signed-off-by
+to certify the code's origin.
+
+00:00:31.340 --> 00:00:34.540
+Your team allows the help, and every test passes.
+
+00:00:34.540 --> 00:00:38.480
+But the author can't explain
+why an expired link now fails.
+
+00:00:38.480 --> 00:00:41.880
+A quick fix can leave all the work
+of checking it to the reviewer.
+
+00:00:41.880 --> 00:00:43.880
+Hold the merge and review together.
+
+00:00:43.880 --> 00:00:46.380
+Ask the agent where the link expires.
+
+00:00:46.380 --> 00:00:50.600
+Have your teammate trace that claim in
+the code and show the test that checks it.
+
+00:00:50.600 --> 00:00:55.520
+Can they explain in their own words what
+changed, why it works and what could still break?
+
+00:00:55.520 --> 00:00:59.000
+There's one more decision, even
+if the author is experienced.
+
+00:00:59.000 --> 00:01:01.460
+Sign-in controls who gets access.
+
+00:01:01.460 --> 00:01:05.700
+Have a senior engineer review that
+code line by line before merging.
+
+00:01:05.700 --> 00:01:10.340
+Use that same care for money, migrations
+and changes to the data model.

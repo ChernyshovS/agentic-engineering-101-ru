@@ -1,0 +1,6 @@
+$ git switch main
+Already on 'main'
+$ scripts/gate.sh; echo "exit: $?"
+lint: ok
+tests: 31 passed
+exit: 0

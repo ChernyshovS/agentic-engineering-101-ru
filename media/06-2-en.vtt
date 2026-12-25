@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.840
+Find the collision.
+
+00:00:05.840 --> 00:00:10.320
+Your second preview won't start,
+and nobody's changed a line of code.
+
+00:00:10.320 --> 00:00:13.380
+Separate worktrees still share a machine.
+
+00:00:13.380 --> 00:00:16.520
+Check which port each preview is trying to use.
+
+00:00:16.520 --> 00:00:21.400
+If both servers want the same local address
+and port, the first one can block the second.
+
+00:00:21.400 --> 00:00:24.200
+Find out what's listening there and who started it.
+
+00:00:24.200 --> 00:00:27.540
+Tell every session to stop only what it started.
+
+00:00:27.540 --> 00:00:30.460
+If another track owns that port, leave it running.
+
+00:00:30.460 --> 00:00:34.900
+Check which ports the team already uses
+and give the second preview a free one.
+
+00:00:34.900 --> 00:00:39.820
+Now both servers start, but one track finds
+records that only the other one wrote.
+
+00:00:39.820 --> 00:00:42.400
+Check where each one saves its data.
+
+00:00:42.400 --> 00:00:48.760
+In Shelf, for example, a setting called
+SHELF_PATH tells the app which file to use.
+
+00:00:48.760 --> 00:00:51.200
+Point each branch at a different file.
+
+00:00:51.200 --> 00:00:56.440
+Give the agent and its terminal the same settings,
+and save them in the track's starting instructions.
+
+00:00:56.440 --> 00:01:01.180
+With the previews running together, check
+which branch answers at each address.
+
+00:01:01.180 --> 00:01:09.360
+For every start, stop and check before a pull request,
+log the time, branch, worktree, port and data location.
+
+00:01:09.360 --> 00:01:12.640
+That tells you which runs
+overlapped and what they shared.
+
+00:01:12.640 --> 00:01:16.900
+Even with separate ports and data,
+all those servers use memory.
+
+00:01:16.900 --> 00:01:22.800
+If a test times out under load, run it alone
+before changing the code or extending the timeout.
+
+00:01:22.800 --> 00:01:26.600
+If it passes alone, investigate
+competition for resources.
+
+00:01:26.600 --> 00:01:30.240
+If it still fails, investigate the failure itself.

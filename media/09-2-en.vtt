@@ -1,0 +1,77 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.480
+Can a report carry risk?
+
+00:00:06.480 --> 00:00:09.020
+A test report lands on your laptop.
+
+00:00:09.020 --> 00:00:13.480
+Check what your agent can reach here,
+even if the tests ran in isolation.
+
+00:00:13.480 --> 00:00:17.620
+An outside contributor chose a file
+name that appears in the report.
+
+00:00:17.620 --> 00:00:19.840
+The words came from outside.
+
+00:00:19.840 --> 00:00:24.320
+Treat them as data, even if they look like instructions.
+
+00:00:24.320 --> 00:00:27.100
+Your desktop agent can't post comments.
+
+00:00:27.100 --> 00:00:30.120
+Does that rule out sending information elsewhere?
+
+00:00:30.120 --> 00:00:31.540
+You don't know yet.
+
+00:00:31.540 --> 00:00:35.600
+Ask whoever manages the laptop
+whether the agent can open web links.
+
+00:00:35.600 --> 00:00:40.620
+They confirm it can, and you verify
+it can also read private client notes.
+
+00:00:40.620 --> 00:00:42.300
+Record both sources.
+
+00:00:42.300 --> 00:00:45.400
+That one session now has all three ingredients.
+
+00:00:45.400 --> 00:00:48.760
+Outside text, private data, and a way out.
+
+00:00:48.760 --> 00:00:53.080
+For this diagnosis, the agent needs
+the notes but no outside connection.
+
+00:00:53.080 --> 00:00:56.520
+Run it locally and block all
+outbound traffic for that session.
+
+00:00:56.520 --> 00:01:01.580
+Verify the session has no route out, then
+check it can still explain the report.
+
+00:01:01.580 --> 00:01:04.480
+Deny the agent access to secret stores.
+
+00:01:04.480 --> 00:01:08.220
+Pass any required key straight
+to the process that needs it.
+
+00:01:08.220 --> 00:01:11.420
+If you need to run somebody
+else's code again, use a separate,
+
+00:01:11.420 --> 00:01:15.920
+disposable workspace with no
+secrets and limited network access.
+
+00:01:15.920 --> 00:01:19.640
+When a report changes hands, check again where it lands.

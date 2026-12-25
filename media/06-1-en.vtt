@@ -1,0 +1,82 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.800
+Give each track its own files.
+
+00:00:06.800 --> 00:00:11.300
+One agent is halfway through editing
+a file when another reformats it.
+
+00:00:11.300 --> 00:00:14.280
+Both windows are open in the same folder.
+
+00:00:14.280 --> 00:00:18.820
+For code your team reviews, give
+each track its own Git worktree.
+
+00:00:18.820 --> 00:00:23.760
+That's another folder in the same repository,
+with its own branch and its own files.
+
+00:00:23.760 --> 00:00:27.440
+If the edits conflict, you deal with
+that when you merge the branches.
+
+00:00:27.440 --> 00:00:33.260
+A shared folder can work for separate documents
+if each agent commits only its own files.
+
+00:00:33.260 --> 00:00:38.280
+For a well-defined task that can run
+remotely, a cloud agent gets its own machine.
+
+00:00:38.280 --> 00:00:42.600
+You have to set up its environment,
+and steering it mid-task can be harder.
+
+00:00:42.600 --> 00:00:46.760
+For a local worktree, fetch the
+latest changes from origin first.
+
+00:00:46.760 --> 00:00:51.480
+Create a new branch from origin slash main
+in a folder beside your main checkout.
+
+00:00:51.480 --> 00:00:53.700
+Use the no-track option.
+
+00:00:53.700 --> 00:00:58.480
+Without it, Git may compare your branch
+against origin slash main by default.
+
+00:00:58.480 --> 00:01:04.400
+On your first push, tell Git to follow the
+remote branch that matches your branch name.
+
+00:01:04.400 --> 00:01:06.940
+Git brings over the files it tracks.
+
+00:01:06.940 --> 00:01:11.640
+Install dependencies and set up any
+local configuration that Git ignores.
+
+00:01:11.640 --> 00:01:16.800
+List the worktrees and check that each session
+is on the right branch before it edits anything.
+
+00:01:16.800 --> 00:01:19.520
+When the agent finishes, check the pull request.
+
+00:01:19.520 --> 00:01:20.400
+Still open?
+
+00:01:20.400 --> 00:01:21.860
+Keep that worktree.
+
+00:01:21.860 --> 00:01:26.800
+Once you've confirmed the merge, remove the
+clean worktree and delete its local branch.
+
+00:01:26.800 --> 00:01:32.480
+If Git refuses to remove the folder, inspect
+what's left before you lose someone's only copy.

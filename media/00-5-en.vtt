@@ -1,0 +1,181 @@
+WEBVTT
+
+1
+00:00:04.790 --> 00:00:06.785
+You don't need to know Python well.
+
+2
+00:00:06.785 --> 00:00:11.387
+You need to be comfortable with branches, pull requests and reading code.
+
+3
+00:00:11.387 --> 00:00:13.543
+You need git, a recent version:
+
+4
+00:00:13.543 --> 00:00:16.760
+modules five to seven isolate tracks with worktrees.
+
+5
+00:00:16.760 --> 00:00:19.851
+A GitHub account and the GitHub CLI, signed in:
+
+6
+00:00:19.851 --> 00:00:22.564
+labs create issues and pull requests.
+
+7
+00:00:22.564 --> 00:00:24.505
+One coding agent on a paid plan:
+
+8
+00:00:24.505 --> 00:00:27.362
+free tiers run out in the middle of parallel labs.
+
+9
+00:00:27.362 --> 00:00:30.650
+Python three point ten or newer, for the practice project.
+
+10
+00:00:30.650 --> 00:00:32.447
+And a terminal you are comfortable in:
+
+11
+00:00:32.447 --> 00:00:35.304
+agents, git and tests all run there.
+
+12
+00:00:35.304 --> 00:00:39.365
+A second agent from a different vendor is optional but useful from module seven,
+
+13
+00:00:39.365 --> 00:00:42.752
+where one vendor's model reviews another's work.
+
+14
+00:00:42.752 --> 00:00:49.095
+At The Agile Monkeys we use Claude Code and Codex side by side, and we pick by role rather than loyalty.
+
+15
+00:00:49.095 --> 00:00:53.264
+In our experience Claude is more conversational and helps us think a problem through,
+
+16
+00:00:53.264 --> 00:00:58.529
+while Codex tends to take a well-defined task and run with it, so we use it a lot for code review.
+
+17
+00:00:58.529 --> 00:01:01.278
+Model behavior changes from release to release.
+
+18
+00:01:01.278 --> 00:01:04.729
+Treat this as a snapshot, not a ranking.
+
+19
+00:01:04.729 --> 00:01:06.005
+Callouts.
+
+20
+00:01:06.005 --> 00:01:08.233
+Four kinds appear in every module:
+
+21
+00:01:08.233 --> 00:01:12.959
+notes about our own practice, practical shortcuts, risks and rules.
+
+22
+00:01:12.959 --> 00:01:16.894
+Important callouts are rules we don't bend, and we explain why.
+
+23
+00:01:16.894 --> 00:01:18.242
+Prompt pairs.
+
+24
+00:01:18.242 --> 00:01:22.573
+When the difference between a weak and a strong prompt is the lesson, we show both.
+
+25
+00:01:22.573 --> 00:01:25.286
+The weak prompt says “explain this code”.
+
+26
+00:01:25.286 --> 00:01:28.844
+The better prompt points the agent at sources, bounds the answer,
+
+27
+00:01:28.844 --> 00:01:32.528
+defines what “explained” means and rules out side effects.
+
+28
+00:01:32.528 --> 00:01:34.774
+It is not longer for the sake of it.
+
+29
+00:01:34.774 --> 00:01:37.595
+Every sentence removes a way to fail.
+
+30
+00:01:37.595 --> 00:01:41.638
+Numbers from our own practice are marked as indicative, not benchmarks.
+
+31
+00:01:41.638 --> 00:01:44.064
+We don't name specific model versions.
+
+32
+00:01:44.064 --> 00:01:49.634
+We say “the strongest model you have access to”, because model names age in weeks.
+
+33
+00:01:49.634 --> 00:01:52.994
+Don't do the labs against production code with real credentials.
+
+34
+00:01:52.994 --> 00:01:57.413
+Use the practice project, or a throwaway copy of your own repository.
+
+35
+00:01:57.413 --> 00:01:58.634
+Prerequisites:
+
+36
+00:01:58.634 --> 00:02:05.445
+git, the GitHub CLI, one coding agent on a paid plan, Python three point ten or newer, a terminal.
+
+37
+00:02:05.445 --> 00:02:07.583
+One safety rule before you start.
+
+38
+00:02:07.583 --> 00:02:11.087
+Some agents offer a mode that runs every command without asking.
+
+39
+00:02:11.087 --> 00:02:12.651
+None of the labs need it.
+
+40
+00:02:12.651 --> 00:02:15.382
+Leave it off until module three explains when it is safe:
+
+41
+00:02:15.382 --> 00:02:19.659
+inside an isolated environment with no credentials worth stealing.
+
+42
+00:02:19.659 --> 00:02:21.474
+Lab zero is next.
+
+43
+00:02:21.474 --> 00:02:23.900
+It is the whole game, once.
+
+44
+00:02:23.900 --> 00:02:26.811
+Ship one real change with agents in about forty-five minutes,
+
+45
+00:02:26.811 --> 00:02:29.296
+and run a second one in parallel while you do it.

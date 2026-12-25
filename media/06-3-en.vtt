@@ -1,0 +1,102 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.000
+Which session comes first?
+
+00:00:05.000 --> 00:00:08.620
+You're reviewing a change when
+two sessions ask for help.
+
+00:00:08.620 --> 00:00:10.460
+Finish the decision you're making.
+
+00:00:10.460 --> 00:00:13.800
+Then take the highest priority session that's waiting.
+
+00:00:13.800 --> 00:00:16.840
+If a storage change has to
+land before another can go in,
+
+00:00:16.840 --> 00:00:20.680
+put the first one at the top, even
+if the second one just pinged you.
+
+00:00:20.680 --> 00:00:26.660
+For a big plan, give one session the job of tracking
+decisions and starting a session for each track.
+
+00:00:26.660 --> 00:00:30.640
+A subagent can handle a narrow
+search and bring back a summary.
+
+00:00:30.640 --> 00:00:34.140
+For work you may need to steer, use a separate window.
+
+00:00:34.140 --> 00:00:37.860
+Name it after the track, save its
+session ID so you can resume it,
+
+00:00:37.860 --> 00:00:41.820
+and keep a terminal beside it to check its work.
+
+00:00:41.820 --> 00:00:48.760
+Before edits begin, ask each agent for its plan and
+the files it'll touch, then have it wait for approval.
+
+00:00:48.760 --> 00:00:53.540
+What if two agents claim the same file and
+the instructions don't say who owns it?
+
+00:00:53.540 --> 00:00:54.900
+Ask the team lead,
+
+00:00:54.900 --> 00:00:59.980
+correct the plans and record the answer in the
+starting instructions so it survives a restart.
+
+00:00:59.980 --> 00:01:05.840
+Have each session run its check before opening a pull
+request and include the result in the description.
+
+00:01:05.840 --> 00:01:12.260
+Before merging, confirm which changes the team
+still wants and keep any paused pull requests open.
+
+00:01:12.260 --> 00:01:16.120
+Inspect the files and rerun
+the checks before each merge.
+
+00:01:16.120 --> 00:01:19.800
+When the first storage change
+lands, notify the second session.
+
+00:01:19.800 --> 00:01:23.000
+Check that it merges the updated
+main branch into its own and
+
+00:01:23.000 --> 00:01:26.560
+explains any conflicts against
+the plan before resolving them.
+
+00:01:26.560 --> 00:01:31.440
+Test that the changes work together on that
+branch and again on main after the merge.
+
+00:01:31.440 --> 00:01:35.600
+For each interaction, note the
+time, the session, what it needed,
+
+00:01:35.600 --> 00:01:40.260
+the minutes you spent and whether better
+instructions could have saved you the interruption.
+
+00:01:40.260 --> 00:01:43.360
+Which session waited longest, and why?
+
+00:01:43.360 --> 00:01:48.140
+If reviews keep piling up or your
+workday keeps getting longer, cut back.
+
+00:01:48.140 --> 00:01:53.980
+Try adding a small, well-defined task when you can
+keep up with reviews without redoing more work.

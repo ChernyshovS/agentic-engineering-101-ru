@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.400
+What belongs in this change?
+
+00:00:06.400 --> 00:00:09.420
+Use the written goal to judge each finding.
+
+00:00:09.420 --> 00:00:12.440
+You ask Shelf to remove book forty-two.
+
+00:00:12.440 --> 00:00:17.220
+That book doesn’t exist, but the
+exit code silently signals success.
+
+00:00:17.220 --> 00:00:19.280
+You’d think it removed a book.
+
+00:00:19.280 --> 00:00:21.680
+Fix that now.
+
+00:00:21.680 --> 00:00:24.540
+Now remove the newest book and add another.
+
+00:00:24.540 --> 00:00:27.080
+The new book gets the same ID.
+
+00:00:27.080 --> 00:00:32.420
+This change covers removal with confirmation
+and explicitly excludes ID reuse.
+
+00:00:32.420 --> 00:00:35.940
+Track that problem in a follow-up issue.
+
+00:00:35.940 --> 00:00:39.040
+A reviewer wants to rename the confirmation flag.
+
+00:00:39.040 --> 00:00:43.180
+The issue already settled that
+choice, so discard the suggestion.
+
+00:00:43.180 --> 00:00:46.680
+Never discard a security or data exposure finding.
+
+00:00:46.680 --> 00:00:51.140
+Fix it, document why you’re deferring
+it, or escalate it to a human.
+
+00:00:51.140 --> 00:00:54.660
+Fix serious slowdowns, duplication introduced here,
+
+00:00:54.660 --> 00:00:58.960
+missing tests for behavior, and
+departures from documented architecture.
+
+00:00:58.960 --> 00:01:05.240
+Have the agent ask you whenever it’s unsure or a fix
+would add a feature, a dependency, or substantial code.
+
+00:01:05.240 --> 00:01:08.960
+That pauses the decision until you
+give a verdict and explain why.
+
+00:01:08.960 --> 00:01:13.420
+Collect both reviews and every
+unresolved thread across all pages.
+
+00:01:13.420 --> 00:01:15.320
+Read each in full.
+
+00:01:15.320 --> 00:01:21.280
+Keep a ledger with one row per finding, its
+source, one verdict, and a reason tied to the goal.
+
+00:01:21.280 --> 00:01:24.400
+Fix now, defer to an issue, or discard.
+
+00:01:24.400 --> 00:01:27.940
+Batch the fixes, run tests, and push once.
+
+00:01:27.940 --> 00:01:33.520
+Put all deferred items and their reasons in one
+follow-up issue and link it from the published ledger.
+
+00:01:33.520 --> 00:01:37.760
+Reply to every thread with the
+decision and reason, then resolve it.

@@ -1,0 +1,141 @@
+WEBVTT
+
+1
+00:00:04.323 --> 00:00:06.838
+We follow the idea behind Diátaxis:
+
+2
+00:00:06.838 --> 00:00:12.408
+different needs call for different kinds of content, and mixing them makes each one worse.
+
+3
+00:00:12.408 --> 00:00:14.618
+Lessons explain one idea.
+
+4
+00:00:14.618 --> 00:00:16.559
+They all share one skeleton:
+
+5
+00:00:16.559 --> 00:00:20.980
+what you'll be able to do, why it matters, concepts, other ways to see it,
+
+6
+00:00:20.980 --> 00:00:25.167
+watch out, check your understanding, key points, go further.
+
+7
+00:00:25.167 --> 00:00:30.396
+If you can answer a lesson's “Check your understanding” questions, skim it and go straight to the lab.
+
+8
+00:00:30.396 --> 00:00:32.175
+Labs are hands-on.
+
+9
+00:00:32.175 --> 00:00:36.092
+Numbered steps, a checkpoint for each step, the literal prompts to type,
+
+10
+00:00:36.092 --> 00:00:39.848
+and a “Done when” checklist you can verify, usually with a command.
+
+11
+00:00:39.848 --> 00:00:43.855
+Every lab runs on the practice project or on your own repository.
+
+12
+00:00:43.855 --> 00:00:45.364
+Reference is for lookups:
+
+13
+00:00:45.364 --> 00:00:50.917
+a glossary with English and Spanish terms, tools, prompt patterns and every source we cite.
+
+14
+00:00:50.917 --> 00:00:53.540
+Workshops contain agendas and a facilitator guide:
+
+15
+00:00:53.540 --> 00:00:54.762
+a ninety-minute taster,
+
+16
+00:00:54.762 --> 00:00:58.248
+a two-day intensive and a four-week follow-up where participants apply
+
+17
+00:00:58.248 --> 00:01:02.924
+modules nine and ten to their own code and measure before and after.
+
+18
+00:01:02.924 --> 00:01:05.871
+The labs share one practice project, shelf:
+
+19
+00:01:05.871 --> 00:01:08.531
+a tiny command-line reading-list manager in Python,
+
+20
+00:01:08.531 --> 00:01:12.574
+standard library only, with unittest tests that run in seconds.
+
+21
+00:01:12.574 --> 00:01:14.838
+Its issue list is designed for this guide:
+
+22
+00:01:14.838 --> 00:01:19.186
+six independent issues you can run in parallel, two issues that deliberately conflict,
+
+23
+00:01:19.186 --> 00:01:23.517
+and one deliberately vague request for practicing discussion before building.
+
+24
+00:01:23.517 --> 00:01:26.967
+Lab zero follows the “whole game” approach from fast.ai:
+
+25
+00:01:26.967 --> 00:01:32.166
+you play a simplified version of the full game first, and study the parts afterwards.
+
+26
+00:01:32.166 --> 00:01:34.628
+Don't treat the guide as a tool manual.
+
+27
+00:01:34.628 --> 00:01:36.083
+Learn the principle.
+
+28
+00:01:36.083 --> 00:01:39.551
+Look up the current flag in the tools reference or the vendor's docs.
+
+29
+00:01:39.551 --> 00:01:41.977
+And don't read without doing the labs.
+
+30
+00:01:41.977 --> 00:01:46.398
+Peter Steinberger calls it a skill you have to learn like any other, like playing an instrument:
+
+31
+00:01:46.398 --> 00:01:50.728
+if you play a piano once, it sounds bad and you decide the piano is bad.
+
+32
+00:01:50.728 --> 00:01:53.321
+The problem isn't the piano.
+
+33
+00:01:53.321 --> 00:02:00.239
+Lessons explain, labs make you practice, reference answers lookups, workshops package it all for a room.
+
+34
+00:02:00.239 --> 00:02:03.541
+This is a skill, not a body of facts.
+
+35
+00:02:03.541 --> 00:02:05.450
+So where should you start?

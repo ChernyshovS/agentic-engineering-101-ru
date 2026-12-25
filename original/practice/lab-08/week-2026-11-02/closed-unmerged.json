@@ -1,0 +1,65 @@
+[
+  {
+    "number": 304,
+    "title": "Clubs: emoji reactions",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "closedAt": "2026-10-28T12:00:00Z",
+    "body": "Not now."
+  },
+  {
+    "number": 316,
+    "title": "Import from Goodreads (attempt A)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "closedAt": "2026-11-03T17:30:00Z",
+    "body": "Guessed the column names. Wrong."
+  },
+  {
+    "number": 319,
+    "title": "Import from Goodreads (attempt B)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "closedAt": "2026-11-04T18:10:00Z",
+    "body": "Guessed the date format. Wrong."
+  },
+  {
+    "number": 323,
+    "title": "Import from Goodreads (attempt C)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "closedAt": "2026-11-05T17:45:00Z",
+    "body": "Right columns, wrong encoding. Superseded by #329, written after reading a real export file."
+  },
+  {
+    "number": 326,
+    "title": "Clubs: member roles",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "closedAt": "2026-11-06T12:20:00Z",
+    "body": "Collided with #325: both rewrote shelf/store.py. Dropped."
+  },
+  {
+    "number": 331,
+    "title": "Store: one file per club",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "closedAt": "2026-11-07T16:00:00Z",
+    "body": "Collided with #318. Dropped."
+  },
+  {
+    "number": 340,
+    "title": "Reminders: email",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "closedAt": "2026-11-11T15:00:00Z",
+    "body": "Out of scope."
+  }
+]

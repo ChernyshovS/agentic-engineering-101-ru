@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.400
+Get an independent review.
+
+00:00:06.400 --> 00:00:10.780
+The agent that wrote the code may carry
+the same assumption into its review.
+
+00:00:10.780 --> 00:00:15.660
+Start a fresh session so the reviewer
+can question that assumption.
+
+00:00:15.660 --> 00:00:20.520
+Before review, record the lines added
+and deleted so you can measure growth.
+
+00:00:20.520 --> 00:00:23.940
+Write the goal yourself at the top of the pull request.
+
+00:00:23.940 --> 00:00:29.680
+In Shelf, the remove command should delete
+exactly one book when you pass the yes flag.
+
+00:00:29.680 --> 00:00:32.360
+Without that flag, every book must stay.
+
+00:00:32.360 --> 00:00:35.760
+Explain who uses the tool and what data it touches.
+
+00:00:35.760 --> 00:00:40.780
+Shelf runs locally, with one user who
+owns the file and no network connection.
+
+00:00:40.780 --> 00:00:46.480
+Link the issue and spell out what’s in scope,
+what’s excluded, and which decisions are settled.
+
+00:00:46.480 --> 00:00:49.680
+Include your test results and
+point to the riskiest code.
+
+00:00:49.680 --> 00:00:51.440
+Check that the statement is visible,
+
+00:00:51.440 --> 00:00:56.280
+then give two fresh reviewers the same
+criteria, changes, and surrounding code.
+
+00:00:56.280 --> 00:01:00.360
+Use a different vendor for the second
+review to reduce shared blind spots.
+
+00:01:00.360 --> 00:01:05.240
+With only one vendor, use another fresh
+session focused on tests and error handling.
+
+00:01:05.240 --> 00:01:07.160
+That gives you less independence.
+
+00:01:07.160 --> 00:01:10.980
+Ask each reviewer to post a
+comment without editing files.
+
+00:01:10.980 --> 00:01:17.600
+For each finding, request a priority, a file and
+line, a failing scenario, and a suggested fix.
+
+00:01:17.600 --> 00:01:21.740
+Could someone delete the confirmation
+check and still pass every test?
+
+00:01:21.740 --> 00:01:25.560
+Allow an empty review so there’s
+no pressure to invent problems.
+
+00:01:25.560 --> 00:01:29.480
+Compare what both reviewers
+caught with what only one noticed.

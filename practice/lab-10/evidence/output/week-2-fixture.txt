@@ -1,0 +1,20 @@
+$ wc -l tests/fixtures/goodreads-messy.csv
+      41 tests/fixtures/goodreads-messy.csv
+
+$ sed -n '1,9p' tests/fixtures/goodreads-messy.csv
+Book Id,Title,Author,ISBN13,My Rating,Date Read,Exclusive Shelf
+4521,"Kindred",Octavia E. Butler,"=""9780807083697""",5,2026/03/01,read
+4522,"The Dispossessed, a novel","Le Guin, Ursula K.",,4,03/14/2026,read
+4523,Piranesi,Susanna Clarke,"=""9781635575637""",0,,to-read
+
+4524,"  Pedro Páramo ",Juan Rulfo,"=""9788437604183""",5,2026/04/02,read
+4525,Kindred,Octavia E. Butler,"=""9780807083697""",5,2026/03/01,read
+4526,"Solaris",Stanisław Lem,9780156027601,3,2026-05-20,currently-reading
+4527,"Never Let Me Go",Kazuo Ishiguro,"=""""",4,2026/06/11,read
+
+What varies, as in the exports clubs send: three date formats, a comma inside a title and an author, the ="..." wrapper on the ISBN, an empty ISBN, a blank row, spaces around a title, the same book twice.
+
+$ python -m unittest tests.test_import_messy
+.......
+Ran 7 tests in 0.038s
+OK

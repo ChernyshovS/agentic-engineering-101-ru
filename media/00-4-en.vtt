@@ -1,0 +1,165 @@
+WEBVTT
+
+1
+00:00:03.963 --> 00:00:07.386
+It depends on how you use coding agents today.
+
+2
+00:00:07.386 --> 00:00:09.326
+If you are new to coding agents:
+
+3
+00:00:09.326 --> 00:00:12.219
+modules zero to ten in order, every lab.
+
+4
+00:00:12.219 --> 00:00:14.322
+Don't skip labs two and three.
+
+5
+00:00:14.322 --> 00:00:18.688
+Don't run sessions in parallel until your agent can verify its own work.
+
+6
+00:00:18.688 --> 00:00:20.665
+If you use one agent every day:
+
+7
+00:00:20.665 --> 00:00:26.649
+lab zero at speed, lab one, your baseline, then modules three, four and five to eight.
+
+8
+00:00:26.649 --> 00:00:28.428
+Don't skip module four.
+
+9
+00:00:28.428 --> 00:00:31.644
+Daily users skip it most often and need it most.
+
+10
+00:00:31.644 --> 00:00:33.944
+If you lead a team or run workshops:
+
+11
+00:00:33.944 --> 00:00:39.317
+modules zero, one, four, seven, eight and nine, then the workshops folder.
+
+12
+00:00:39.317 --> 00:00:43.504
+Don't skip lab one for yourself, before you ask anyone else to measure.
+
+13
+00:00:43.504 --> 00:00:47.044
+Most modules take one to two and a half hours, including the lab.
+
+14
+00:00:47.044 --> 00:00:49.632
+Lab one asks you to log a normal week of work,
+
+15
+00:00:49.632 --> 00:00:53.981
+so start it early and keep going with module two while the week runs.
+
+16
+00:00:53.981 --> 00:00:56.982
+Whole game first, or foundations first?
+
+17
+00:00:56.982 --> 00:01:02.642
+We start with lab zero because seeing the full cycle once makes every later module easier to place.
+
+18
+00:01:02.642 --> 00:01:06.937
+Some people learn better by mastering one agent before they see three sessions at once.
+
+19
+00:01:06.937 --> 00:01:07.943
+That works too:
+
+20
+00:01:07.943 --> 00:01:14.597
+do steps one to three of lab zero, skip the parallel and review steps, and come back to them after module three.
+
+21
+00:01:14.597 --> 00:01:16.448
+How far should you go?
+
+22
+00:01:16.448 --> 00:01:18.586
+Not everyone wants twenty sessions.
+
+23
+00:01:18.586 --> 00:01:24.211
+Mitchell Hashimoto describes getting real value from a single background agent with notifications off.
+
+24
+00:01:24.211 --> 00:01:29.045
+Simon Willison notes that he can only review and land one significant change at a time.
+
+25
+00:01:29.045 --> 00:01:33.519
+These are serious engineers, and parallelism is not a virtue in itself.
+
+26
+00:01:33.519 --> 00:01:34.418
+What we do:
+
+27
+00:01:34.418 --> 00:01:38.479
+we run many sessions, but only once verification and context are in place,
+
+28
+00:01:38.479 --> 00:01:41.372
+and we treat your attention as the real constraint.
+
+29
+00:01:41.372 --> 00:01:46.565
+If you finish module six and find that three sessions is your sweet spot, that is a valid result.
+
+30
+00:01:46.565 --> 00:01:50.726
+Measure it against your lab one baseline and decide with data.
+
+31
+00:01:50.726 --> 00:01:54.302
+Don't build your own orchestration system before shipping anything.
+
+32
+00:01:54.302 --> 00:01:56.224
+Start with a plain setup.
+
+33
+00:01:56.224 --> 00:02:02.657
+Steinberger calls the urge to over-build “the agentic trap”, and DHH expects vendors to absorb most of it:
+
+34
+00:02:02.657 --> 00:02:05.640
+“We're not all gonna have to build our own coordination harnesses.”
+
+35
+00:02:05.640 --> 00:02:09.001
+And don't compare yourself with the most extreme public claims.
+
+36
+00:02:09.001 --> 00:02:11.301
+Some people describe running hundreds of agents,
+
+37
+00:02:11.301 --> 00:02:15.872
+often with effectively unlimited tokens and years of custom tooling.
+
+38
+00:02:15.872 --> 00:02:18.801
+Choose a path by how you use agents today.
+
+39
+00:02:18.801 --> 00:02:22.053
+Skip a lesson only if you can answer its questions.
+
+40
+00:02:22.053 --> 00:02:25.070
+Compare yourself with your own baseline.
+
+41
+00:02:25.070 --> 00:02:27.842
+Before lab zero, check your machine.

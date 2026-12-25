@@ -1,0 +1,115 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.920
+Why it is like this.
+
+00:00:05.920 --> 00:00:09.740
+Thursday's rejection should
+never have lived only in a chat.
+
+00:00:09.740 --> 00:00:12.300
+Have the agent record it as a decision record:
+
+00:00:12.300 --> 00:00:17.240
+the context and its evidence, the
+options, the decision, and what follows.
+
+00:00:17.240 --> 00:00:19.940
+Link it from the ACTIVE row it affects.
+
+00:00:19.940 --> 00:00:26.500
+When you hand a task to an agent, list the decisions
+already made, and tell it not to reopen them.
+
+00:00:26.500 --> 00:00:28.560
+Decisions change.
+
+00:00:28.560 --> 00:00:33.140
+When one does, don't rewrite the
+old record, and don't delete it.
+
+00:00:33.140 --> 00:00:37.760
+Mark it superseded, with the date and
+a link to the one that replaces it.
+
+00:00:37.760 --> 00:00:40.940
+Old code and old data still reflect it.
+
+00:00:40.940 --> 00:00:43.100
+And a deleted decision comes back:
+
+00:00:43.100 --> 00:00:48.340
+months later, an agent that only sees
+the current code proposes it again.
+
+00:00:48.340 --> 00:00:50.000
+Then commit it.
+
+00:00:50.000 --> 00:00:53.660
+A knowledge base change that
+isn't committed didn't happen.
+
+00:00:53.660 --> 00:00:58.760
+A session on another copy of the repository
+can't see it, and a teammate can't pull it.
+
+00:00:58.760 --> 00:01:02.520
+End every session with a commit and a push.
+
+00:01:02.520 --> 00:01:05.640
+Agents write most of the knowledge base as they work:
+
+00:01:05.640 --> 00:01:08.700
+decisions, research, what they learned.
+
+00:01:08.700 --> 00:01:10.440
+It will have errors.
+
+00:01:10.440 --> 00:01:14.300
+When you spot one, say “this is wrong, fix it”.
+
+00:01:14.300 --> 00:01:18.140
+Months of context are worth more than the mistakes.
+
+00:01:18.140 --> 00:01:20.800
+That works because of two rules.
+
+00:01:20.800 --> 00:01:23.340
+First, live systems win.
+
+00:01:23.340 --> 00:01:26.360
+The knowledge base is a snapshot with a date.
+
+00:01:26.360 --> 00:01:30.780
+The code, CI and the state of
+each pull request are today.
+
+00:01:30.780 --> 00:01:36.680
+If ACTIVE says the export shipped, but its pull
+request is still open, the pull request is right.
+
+00:01:36.680 --> 00:01:38.840
+Treat the disagreement as a blocker:
+
+00:01:38.840 --> 00:01:41.780
+flag it and fix the row before going on.
+
+00:01:41.780 --> 00:01:44.420
+Second, check claims against the code:
+
+00:01:44.420 --> 00:01:48.500
+read the current code before building on an old issue.
+
+00:01:48.500 --> 00:01:53.380
+If an agent ever trusts the snapshot,
+add one line to your instruction file:
+
+00:01:53.380 --> 00:01:58.480
+when the knowledge base disagrees with the
+code or GitHub, trust those and flag it.
+
+00:01:58.480 --> 00:02:00.780
+The knowledge base remembers for you.
+
+00:02:00.780 --> 00:02:02.780
+It doesn't understand for you.

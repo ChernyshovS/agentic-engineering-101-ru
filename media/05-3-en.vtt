@@ -1,0 +1,148 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.720
+Delegate without losing control.
+
+00:00:06.720 --> 00:00:09.180
+“Fix the album, as discussed.”
+
+00:00:09.180 --> 00:00:12.040
+A fresh session never heard that discussion.
+
+00:00:12.040 --> 00:00:13.860
+What would it have to guess?
+
+00:00:13.860 --> 00:00:18.420
+Give it an issue that explains the outcome,
+a kickoff prompt that tells it how to start,
+
+00:00:18.420 --> 00:00:23.700
+and, if work changes hands, a
+handoff that says where to continue.
+
+00:00:23.700 --> 00:00:25.520
+Start with the user.
+
+00:00:25.520 --> 00:00:28.940
+“After I compact an album, my caption disappears.”
+
+00:00:28.940 --> 00:00:33.960
+Attach the steps that reproduce it and point
+to the function that rebuilds each entry.
+
+00:00:33.960 --> 00:00:35.540
+Sketch the fix.
+
+00:00:35.540 --> 00:00:38.320
+Preserve the caption when rewriting the entry.
+
+00:00:38.320 --> 00:00:40.380
+Leave bulk editing out.
+
+00:00:40.380 --> 00:00:42.760
+Link the agreement with the editor team.
+
+00:00:42.760 --> 00:00:44.500
+How will you know it worked?
+
+00:00:44.500 --> 00:00:47.040
+Save, compact, reopen.
+
+00:00:47.040 --> 00:00:49.340
+The caption still reads Home.
+
+00:00:49.340 --> 00:00:52.040
+Ask the planning session to draft the issues.
+
+00:00:52.040 --> 00:00:56.000
+Review the titles, sizes and
+overlaps before it creates them.
+
+00:00:56.000 --> 00:00:58.020
+Then read one as a newcomer.
+
+00:00:58.020 --> 00:01:00.060
+Can you tell what success looks like?
+
+00:01:00.060 --> 00:01:02.660
+Now give one session its starting instructions.
+
+00:01:02.660 --> 00:01:07.460
+Use a separate worktree, a folder for its
+own branch, and a private copy of the album.
+
+00:01:07.460 --> 00:01:10.560
+Two branches can still overwrite the same data.
+
+00:01:10.560 --> 00:01:11.760
+Before writing code,
+
+00:01:11.760 --> 00:01:17.500
+run the existing album rewrite function on a
+sample entry with a filename and the caption Home.
+
+00:01:17.500 --> 00:01:19.080
+Does it drop the caption?
+
+00:01:19.080 --> 00:01:22.440
+If the premise is wrong, stop and report what you found.
+
+00:01:22.440 --> 00:01:24.880
+Put the same order in both kickoff prompts.
+
+00:01:24.880 --> 00:01:26.860
+The editor merges first.
+
+00:01:26.860 --> 00:01:30.800
+The compactor session pulls in
+that change before its final check.
+
+00:01:30.800 --> 00:01:35.460
+If preserving captions requires a
+format decision nobody made, pause.
+
+00:01:35.460 --> 00:01:36.740
+Explain the options.
+
+00:01:36.740 --> 00:01:41.180
+For a completed fix, show that the test
+fails without it and passes with it.
+
+00:01:41.180 --> 00:01:44.000
+Run the full checks and report what you skipped.
+
+00:01:44.000 --> 00:01:46.093
+What if someone takes over halfway?
+
+00:01:46.093 --> 00:01:48.340
+“Almost done” leaves them guessing.
+
+00:01:48.340 --> 00:01:49.520
+Try this.
+
+00:01:49.520 --> 00:01:53.740
+“I verified that Home disappears
+when I rewrite and reopen the sample.
+
+00:01:53.740 --> 00:01:55.800
+I suspect the writer drops it.
+
+00:01:55.800 --> 00:01:57.460
+I haven't checked the reader.
+
+00:01:57.460 --> 00:02:00.620
+Next, inspect the saved entry before reopening.”
+
+00:02:00.620 --> 00:02:06.180
+The next session can separate evidence from
+a guess and knows exactly where to begin.
+
+00:02:06.180 --> 00:02:08.960
+Give a fresh session just the instructions.
+
+00:02:08.960 --> 00:02:13.260
+Ask what it will check first, what's
+already decided and where it would stop.
+
+00:02:13.260 --> 00:02:15.740
+Fill any gaps before it starts.

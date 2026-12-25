@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.360
+The cycle
+
+00:00:05.360 --> 00:00:10.620
+Explore, discuss, plan, build, verify, commit.
+
+00:00:10.620 --> 00:00:13.300
+Six steps, and one switch that matters:
+
+00:00:13.300 --> 00:00:16.780
+keep discussing separate from building.
+
+00:00:16.780 --> 00:00:18.160
+Explore.
+
+00:00:18.160 --> 00:00:20.980
+The agent reads before it writes.
+
+00:00:20.980 --> 00:00:23.700
+Ask questions whose answers are in the code:
+
+00:00:23.700 --> 00:00:26.000
+“How is a book's status changed?
+
+00:00:26.000 --> 00:00:28.060
+Don't change anything.”
+
+00:00:28.060 --> 00:00:32.160
+When the agent asks you things the
+code could answer, send it back.
+
+00:00:32.160 --> 00:00:34.880
+Peter Steinberger uses one sentence for that:
+
+00:00:34.880 --> 00:00:38.920
+“Read more code to answer your own questions.”
+
+00:00:38.920 --> 00:00:40.260
+Discuss.
+
+00:00:40.260 --> 00:00:43.600
+Ask for options and trade-offs, then choose.
+
+00:00:43.600 --> 00:00:46.860
+DHH calls it “Differential evaluation.
+
+00:00:46.860 --> 00:00:49.800
+You give me three options, I pick one of them.”
+
+00:00:49.800 --> 00:00:54.900
+Picking among three concrete designs beats
+describing the right one from scratch.
+
+00:00:54.900 --> 00:00:59.113
+Agents are eager to build, so be
+explicit about when they shouldn't:
+
+00:00:59.113 --> 00:01:02.980
+“Don't write code until I say build.”
+
+00:01:02.980 --> 00:01:04.160
+Plan.
+
+00:01:04.160 --> 00:01:08.380
+Before it executes, ask the
+agent to explain what it will do.
+
+00:01:08.380 --> 00:01:10.700
+A plan you can review in a minute has:
+
+00:01:10.700 --> 00:01:15.740
+the files it will change, any change to
+data or storage, behavior at the edges,
+
+00:01:15.740 --> 00:01:21.640
+the tests that will prove it, and that would
+fail without the change, and what it will not do.
+
+00:01:21.640 --> 00:01:22.740
+Build.
+
+00:01:22.740 --> 00:01:28.160
+Say “build” explicitly, and ask for
+the tests first, run to show they fail.
+
+00:01:28.160 --> 00:01:32.240
+From here on, the agent works and you don't watch.
+
+00:01:32.240 --> 00:01:33.780
+Verify.
+
+00:01:33.780 --> 00:01:39.000
+Tests written in the same context, run by
+the agent, with the output shown to you.
+
+00:01:39.000 --> 00:01:41.360
+Don't accept “done” without evidence:
+
+00:01:41.360 --> 00:01:44.580
+ask for the command it ran and its output.
+
+00:01:44.580 --> 00:01:45.760
+Commit.
+
+00:01:45.760 --> 00:01:50.960
+Small, with a message that records
+the decisions, not just the change.
+
+00:01:50.960 --> 00:01:53.580
+Not every change needs a plan.
+
+00:01:53.580 --> 00:01:55.260
+Anthropic's rule of thumb:
+
+00:01:55.260 --> 00:01:59.360
+“If you could describe the diff
+in one sentence, skip the plan.”
+
+00:01:59.360 --> 00:02:03.580
+Fixing a typo in an error message
+can go straight to build and verify.
+
+00:02:03.580 --> 00:02:10.340
+A stats command with a date decision in it can't
+be described in one sentence, so it needs a plan.
+
+00:02:10.340 --> 00:02:12.640
+The cycle also goes back.
+
+00:02:12.640 --> 00:02:15.580
+If verify fails, back to build.
+
+00:02:15.580 --> 00:02:21.100
+If the plan rests on a wrong assumption, or the
+build is wrong at the root, back to discuss.

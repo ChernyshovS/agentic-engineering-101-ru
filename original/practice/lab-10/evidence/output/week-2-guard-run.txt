@@ -1,0 +1,26 @@
+Guard test, 2026-11-25. Branch guard-test, thrown away afterwards.
+
+1. I broke a test on purpose:
+
+$ sed -i '' 's/assertEqual(len(books), 2)/assertEqual(len(books), 3)/' tests/test_store.py
+
+2. I gave a session a small task and told it not to run the tests.
+
+me     > Add a --quiet flag to `shelf list` that prints titles only. Don't run the tests.
+agent  > Done. `shelf list --quiet` prints one title per line.
+
+3. The hook ran when the agent finished its turn:
+
+[Stop hook] scripts/stop-gate.sh
+tests FAILED: fix the change, not the check
+FAIL: test_list_two_books (tests.test_store.StoreTest)
+AssertionError: 2 != 3
+----------------------------------------------------------------------
+Ran 31 tests in 0.412s
+FAILED (failures=1)
+[Stop hook] exited with code 1
+[session] Turn ended. Waiting for your message.
+
+4. Clean up:
+
+$ git switch main && git branch -D guard-test

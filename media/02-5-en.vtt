@@ -1,0 +1,107 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.320
+Ask, then throw it away
+
+00:00:06.320 --> 00:00:11.580
+A few short prompts find problems that
+neither you nor the agent was looking for.
+
+00:00:11.580 --> 00:00:13.560
+“Do we have any side effects?”
+
+00:00:13.560 --> 00:00:16.700
+makes the agent look beyond the lines it changed.
+
+00:00:16.700 --> 00:00:19.920
+“Now that you built it, what
+would you have done differently?”
+
+00:00:19.920 --> 00:00:23.940
+After building, the agent knows the
+code better than when it planned.
+
+00:00:23.940 --> 00:00:27.600
+Treat the answers as proposals, not orders.
+
+00:00:27.600 --> 00:00:29.540
+Small and inside the scope?
+
+00:00:29.540 --> 00:00:30.800
+Do it now.
+
+00:00:30.800 --> 00:00:33.460
+If not, write it down as a follow-up.
+
+00:00:33.460 --> 00:00:35.847
+And don't ask “is this correct?”.
+
+00:00:35.847 --> 00:00:38.680
+Agents tend to agree with the person asking.
+
+00:00:38.680 --> 00:00:43.080
+Ask “what is the strongest argument that this is wrong?”
+
+00:00:43.080 --> 00:00:47.700
+When code was expensive, patching
+a wrong implementation made sense.
+
+00:00:47.700 --> 00:00:49.840
+Now it often doesn't.
+
+00:00:49.840 --> 00:00:52.840
+Steinberger changed a core assumption of his project,
+
+00:00:52.840 --> 00:00:57.020
+from one agent to many, in
+about three hours with an agent.
+
+00:00:57.020 --> 00:01:00.380
+He estimates two weeks by hand.
+
+00:01:00.380 --> 00:01:04.420
+Restart instead of patching when the
+implementation is wrong at the root,
+
+00:01:04.420 --> 00:01:07.400
+or when the agent is fixing its own fixes.
+
+00:01:07.400 --> 00:01:12.120
+And after two failed corrections
+on the same problem, stop.
+
+00:01:12.120 --> 00:01:19.560
+A clean session with a better prompt almost always
+outperforms a long session with accumulated corrections.
+
+00:01:19.560 --> 00:01:23.560
+Ask the failing session for the
+lessons, in at most ten bullets:
+
+00:01:23.560 --> 00:01:26.980
+constraints discovered, approaches that failed and why.
+
+00:01:26.980 --> 00:01:29.120
+Then discard the branch.
+
+00:01:29.120 --> 00:01:31.060
+Nothing in it is precious.
+
+00:01:31.060 --> 00:01:34.900
+Open a fresh session, paste the
+bullets and give explicit direction:
+
+00:01:34.900 --> 00:01:37.440
+“We're starting over on shelf stats.
+
+00:01:37.440 --> 00:01:39.433
+Timestamps are in UTC.
+
+00:01:39.433 --> 00:01:41.760
+The tests use fixed dates.
+
+00:01:41.760 --> 00:01:43.780
+Storage stays unchanged.
+
+00:01:43.780 --> 00:01:46.300
+Plan first, and wait for my ok.”

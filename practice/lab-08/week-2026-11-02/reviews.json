@@ -1,0 +1,186 @@
+[
+  {
+    "number": 309,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 192,
+    "linesAtMerge": 192
+  },
+  {
+    "number": 311,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 20,
+    "linesAtMerge": 20
+  },
+  {
+    "number": 312,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 248,
+    "linesAtMerge": 248
+  },
+  {
+    "number": 313,
+    "reviews": 3,
+    "pushes": 3,
+    "linesAtFirstReview": 280,
+    "linesAtMerge": 332,
+    "highPriorityFindingsByRound": [
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 314,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 67,
+    "linesAtMerge": 67
+  },
+  {
+    "number": 315,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 223,
+    "linesAtMerge": 223
+  },
+  {
+    "number": 317,
+    "reviews": 5,
+    "pushes": 5,
+    "linesAtFirstReview": 300,
+    "linesAtMerge": 455,
+    "highPriorityFindingsByRound": [
+      2,
+      2,
+      1,
+      2,
+      1
+    ]
+  },
+  {
+    "number": 318,
+    "reviews": 9,
+    "pushes": 9,
+    "linesAtFirstReview": 420,
+    "linesAtMerge": 3260,
+    "highPriorityFindingsByRound": [
+      4,
+      4,
+      3,
+      4,
+      3,
+      3,
+      4,
+      3,
+      3
+    ]
+  },
+  {
+    "number": 320,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 134,
+    "linesAtMerge": 134
+  },
+  {
+    "number": 321,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 97,
+    "linesAtMerge": 97
+  },
+  {
+    "number": 322,
+    "reviews": 4,
+    "pushes": 4,
+    "linesAtFirstReview": 290,
+    "linesAtMerge": 362,
+    "highPriorityFindingsByRound": [
+      2,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "number": 324,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 77,
+    "linesAtMerge": 77
+  },
+  {
+    "number": 327,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 248,
+    "linesAtMerge": 248
+  },
+  {
+    "number": 325,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 300,
+    "linesAtMerge": 300
+  },
+  {
+    "number": 328,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 101,
+    "linesAtMerge": 101
+  },
+  {
+    "number": 329,
+    "reviews": 6,
+    "pushes": 6,
+    "linesAtFirstReview": 380,
+    "linesAtMerge": 660,
+    "highPriorityFindingsByRound": [
+      3,
+      2,
+      2,
+      2,
+      2,
+      2
+    ]
+  },
+  {
+    "number": 330,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 296,
+    "linesAtMerge": 296
+  },
+  {
+    "number": 332,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 117,
+    "linesAtMerge": 117
+  },
+  {
+    "number": 333,
+    "reviews": 2,
+    "pushes": 2,
+    "linesAtFirstReview": 275,
+    "linesAtMerge": 275
+  },
+  {
+    "number": 335,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 42,
+    "linesAtMerge": 42
+  },
+  {
+    "number": 334,
+    "reviews": 1,
+    "pushes": 1,
+    "linesAtFirstReview": 129,
+    "linesAtMerge": 129
+  }
+]

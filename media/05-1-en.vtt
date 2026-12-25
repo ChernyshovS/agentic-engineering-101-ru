@@ -1,0 +1,135 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.080
+What can run in parallel?
+
+00:00:05.080 --> 00:00:06.280
+Five terminals.
+
+00:00:06.280 --> 00:00:07.740
+Five agents.
+
+00:00:07.740 --> 00:00:11.780
+Forty minutes later, two changes
+fit together perfectly in Git.
+
+00:00:11.780 --> 00:00:15.160
+Open your photo album, and every caption is gone.
+
+00:00:15.160 --> 00:00:19.840
+Before you split the work, ask what each
+change assumes the other will leave alone.
+
+00:00:19.840 --> 00:00:21.960
+One session lets you add captions.
+
+00:00:21.960 --> 00:00:26.020
+It saves a photo with two
+fields, a filename and a caption.
+
+00:00:26.020 --> 00:00:28.400
+Another session makes albums smaller.
+
+00:00:28.400 --> 00:00:32.580
+It reuses a function that rebuilds
+each entry from the filename.
+
+00:00:32.580 --> 00:00:34.800
+Yesterday, that was everything.
+
+00:00:34.800 --> 00:00:38.760
+If both sessions edit the same
+lines, Git can flag a conflict.
+
+00:00:38.760 --> 00:00:40.520
+That's textual overlap.
+
+00:00:40.520 --> 00:00:44.040
+Here, one edits the editor,
+the other edits the compactor.
+
+00:00:44.040 --> 00:00:45.120
+Different files.
+
+00:00:45.120 --> 00:00:48.380
+Both depend on what counts as a complete photo entry.
+
+00:00:48.380 --> 00:00:50.480
+That's their shared contract.
+
+00:00:50.480 --> 00:00:55.400
+When one changes that assumption and the other
+still relies on it, you have semantic overlap.
+
+00:00:55.400 --> 00:00:58.520
+The code can merge cleanly and still lose data.
+
+00:00:58.520 --> 00:01:03.200
+Ask the agent to map each issue to the files
+it touches and the contracts it changes.
+
+00:01:03.200 --> 00:01:05.000
+Then check one claim yourself.
+
+00:01:05.000 --> 00:01:06.960
+Find the function that writes the entry.
+
+00:01:06.960 --> 00:01:09.080
+Follow it to the function that reads it back.
+
+00:01:09.080 --> 00:01:11.800
+Which piece of information could disappear on the way?
+
+00:01:11.800 --> 00:01:14.300
+Estimate the time and the files involved.
+
+00:01:14.300 --> 00:01:19.140
+That's a first estimate of the change's blast
+radius, how far its effects might reach.
+
+00:01:19.140 --> 00:01:22.593
+If a change is too big to review, shrink the behavior.
+
+00:01:22.593 --> 00:01:28.273
+Instead of building storage this week and the editor
+next week, let someone save and reopen one caption.
+
+00:01:28.273 --> 00:01:29.927
+Leave bulk editing for later.
+
+00:01:29.927 --> 00:01:34.193
+That gives you one small issue and one
+pull request you can test end to end.
+
+00:01:34.193 --> 00:01:39.500
+And if the request just says, “Make sharing
+better,” ask who needs to share what, and with whom.
+
+00:01:39.500 --> 00:01:41.820
+That answer could change the whole design.
+
+00:01:41.820 --> 00:01:44.247
+Now group the ready issues into tracks.
+
+00:01:44.247 --> 00:01:46.660
+A track is work you can give one session.
+
+00:01:46.660 --> 00:01:48.113
+Name the files it owns.
+
+00:01:48.113 --> 00:01:49.873
+No shared files or contracts?
+
+00:01:49.873 --> 00:01:51.740
+The tracks can run independently.
+
+00:01:51.740 --> 00:01:54.780
+If small changes overlap, agree on the merge order.
+
+00:01:54.780 --> 00:01:58.913
+If large changes overlap, keep them
+together or do them in sequence.
+
+00:01:58.913 --> 00:02:03.900
+Before opening another terminal, name one assumption
+that session could break for someone else.

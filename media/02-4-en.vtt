@@ -1,0 +1,151 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.880
+Review intent, not lines
+
+00:00:06.880 --> 00:00:09.420
+A plan takes a minute to read.
+
+00:00:09.420 --> 00:00:14.840
+A 400-line diff takes twenty, and you can
+still miss the wrong assumption buried in it.
+
+00:00:14.840 --> 00:00:16.573
+HumanLayer puts it plainly:
+
+00:00:16.573 --> 00:00:20.900
+“a bad line of a plan could lead
+to hundreds of bad lines of code.”
+
+00:00:20.900 --> 00:00:26.580
+So for any non-trivial change, the first
+thing you review should not be a diff.
+
+00:00:26.580 --> 00:00:29.440
+There are two ways to get a reviewable plan.
+
+00:00:29.440 --> 00:00:30.360
+Plan mode:
+
+00:00:30.360 --> 00:00:35.100
+a read-only mode that explores and
+proposes a plan without editing files.
+
+00:00:35.100 --> 00:00:37.400
+Anthropic recommends planning in it.
+
+00:00:37.400 --> 00:00:39.220
+Or a conversation.
+
+00:00:39.220 --> 00:00:42.000
+Peter Steinberger stopped using plan mode.
+
+00:00:42.000 --> 00:00:46.600
+He wrote that it “feels like a hack that was
+necessary for older generations of models”,
+
+00:00:46.600 --> 00:00:48.940
+and gets the same effect by talking.
+
+00:00:48.940 --> 00:00:51.220
+His change of mind is the real lesson:
+
+00:00:51.220 --> 00:00:54.600
+the best mechanism depends on this season's models.
+
+00:00:54.600 --> 00:00:56.580
+The goal doesn't change.
+
+00:00:56.580 --> 00:01:02.900
+At The Agile Monkeys, for non-trivial work,
+the first thing we review is never a diff.
+
+00:01:02.900 --> 00:01:06.960
+Ask for the plan in under 25 lines, then wait.
+
+00:01:06.960 --> 00:01:09.400
+Answer with one-sentence corrections:
+
+00:01:09.400 --> 00:01:13.020
+“Don't add --json, that's another issue.”
+
+00:01:13.020 --> 00:01:17.160
+“Use the calendar year in UTC,
+like the stored timestamps.”
+
+00:01:17.160 --> 00:01:23.640
+“The tests must not depend on today's date;
+write the shelf file with fixed timestamps.”
+
+00:01:23.640 --> 00:01:29.460
+Some problems are hard to see in plans or
+diffs, because they live in how pieces interact.
+
+00:01:29.460 --> 00:01:33.360
+For those, ask the agent to
+draw the system from the code.
+
+00:01:33.360 --> 00:01:38.860
+At The Agile Monkeys, one of our engineers was
+about to redo a whole system they thought was wrong.
+
+00:01:38.860 --> 00:01:43.480
+Before redoing it, they asked the agent
+for a visual architecture document.
+
+00:01:43.480 --> 00:01:45.840
+It showed the real problem at once:
+
+00:01:45.840 --> 00:01:48.820
+commands that failed without anything recording it.
+
+00:01:48.820 --> 00:01:51.860
+The fix took one sentence.
+
+00:01:51.860 --> 00:01:53.440
+Three rules.
+
+00:01:53.440 --> 00:01:55.560
+Don't edit the document yourself:
+
+00:01:55.560 --> 00:02:00.380
+tell the agent what's wrong, and let it
+fix the code and the document together.
+
+00:02:00.380 --> 00:02:02.740
+Ask for pictures, not paragraphs:
+
+00:02:02.740 --> 00:02:05.240
+a wrong arrow shows at a glance.
+
+00:02:05.240 --> 00:02:06.880
+And ground it in the code:
+
+00:02:06.880 --> 00:02:10.520
+ask for file and line on every arrow.
+
+00:02:10.520 --> 00:02:13.820
+Your bandwidth limits you in both directions.
+
+00:02:13.820 --> 00:02:17.260
+Information comes out as plans,
+explanations and reports,
+
+00:02:17.260 --> 00:02:21.480
+and a wall of Markdown takes as
+long to read when an agent wrote it.
+
+00:02:21.480 --> 00:02:24.440
+So apply the drawing rule to everything you read:
+
+00:02:24.440 --> 00:02:29.100
+explanations come with a picture,
+reports as a small HTML page.
+
+00:02:29.100 --> 00:02:34.940
+And write down once how you understand
+best, as a personal skill, and reuse it.
+
+00:02:34.940 --> 00:02:39.580
+Never let the diff be the first place
+you discover what the agent decided.

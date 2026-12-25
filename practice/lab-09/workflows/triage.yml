@@ -1,0 +1,19 @@
+# .github/workflows/triage.yml in the team's Shelf repository, 1 December 2026.
+# The triage bot, set up by Tomás in October. It reads each new issue, adds one
+# label and posts a comment: a two-line summary with links to related issues
+# and to the pages it looked at.
+name: triage
+on:
+  issues:
+    types: [opened]
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Label and summarize the issue
+        run: python3 tools/triage_bot.py --issue "$ISSUE_NUMBER"
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          MODEL_API_KEY: ${{ secrets.REVIEW_BOT_KEY }}
+          GH_TOKEN: ${{ secrets.TRIAGE_TOKEN }}

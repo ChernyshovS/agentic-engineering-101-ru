@@ -1,0 +1,117 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.520
+Close the loop.
+
+00:00:05.520 --> 00:00:08.500
+You ask an agent for a CSV export.
+
+00:00:08.500 --> 00:00:09.340
+It answers:
+
+00:00:09.340 --> 00:00:10.280
+“Done.
+
+00:00:10.280 --> 00:00:11.980
+All tests pass.”
+
+00:00:11.980 --> 00:00:15.400
+The export breaks as soon as a title has a comma.
+
+00:00:15.400 --> 00:00:17.740
+The agent never ran the export.
+
+00:00:17.740 --> 00:00:21.480
+It ran two test files out of
+forty, the two it had edited.
+
+00:00:21.480 --> 00:00:22.860
+It wasn't lying.
+
+00:00:22.860 --> 00:00:27.220
+The work looked done, and that
+was the only signal it had.
+
+00:00:27.220 --> 00:00:29.700
+So give it a check it can run on its own:
+
+00:00:29.700 --> 00:00:32.720
+the whole test suite, the build, a linter.
+
+00:00:32.720 --> 00:00:34.160
+Then it works in a loop:
+
+00:00:34.160 --> 00:00:39.100
+change, run the check, read the
+output, fix, until it passes.
+
+00:00:39.100 --> 00:00:41.440
+You can check one session by hand.
+
+00:00:41.440 --> 00:00:43.660
+Not five, not twenty.
+
+00:00:43.660 --> 00:00:47.300
+Better checks, more work you can hand over.
+
+00:00:47.300 --> 00:00:49.300
+A good check runs without you:
+
+00:00:49.300 --> 00:00:53.440
+no button to click, no credential
+or VPN it doesn't have.
+
+00:00:53.440 --> 00:00:54.480
+It's fast:
+
+00:00:54.480 --> 00:00:57.540
+seconds, not a forty-minute CI run.
+
+00:00:57.540 --> 00:00:59.560
+Slow checks get skipped.
+
+00:00:59.560 --> 00:01:03.040
+It's quiet when it passes, and specific when it fails:
+
+00:01:03.040 --> 00:01:06.300
+which test, what it expected, what came out.
+
+00:01:06.300 --> 00:01:08.740
+And it gives the same answer every time:
+
+00:01:08.740 --> 00:01:14.020
+a test that fails at random teaches
+the agent that red means nothing.
+
+00:01:14.020 --> 00:01:16.140
+The loop shapes the code, too:
+
+00:01:16.140 --> 00:01:21.320
+a command line the agent can run, and
+logs in a file, not only in a dashboard.
+
+00:01:21.320 --> 00:01:25.780
+One local command runs lint,
+type checks, build and tests.
+
+00:01:25.780 --> 00:01:28.000
+Name it in your instruction file.
+
+00:01:28.000 --> 00:01:32.520
+That command is the loop, and CI is the backstop.
+
+00:01:32.520 --> 00:01:36.640
+When an agent says done, ask for evidence, not claims:
+
+00:01:36.640 --> 00:01:39.540
+the commands it ran, and what they printed.
+
+00:01:39.540 --> 00:01:42.720
+Reading that is faster than running everything again.
+
+00:01:42.720 --> 00:01:47.680
+If a check couldn't run, the agent
+should say which one, and why.
+
+00:01:47.680 --> 00:01:51.440
+If the agent can't run a check, you are the check.

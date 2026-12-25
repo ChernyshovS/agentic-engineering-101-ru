@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.000
+What can you pass on?
+
+00:00:06.000 --> 00:00:08.200
+Two people book the same seat.
+
+00:00:08.200 --> 00:00:09.900
+Both get a ticket.
+
+00:00:09.900 --> 00:00:13.680
+Your team reviewed the change
+and recorded every decision.
+
+00:00:13.680 --> 00:00:15.860
+That proves the review happened.
+
+00:00:15.860 --> 00:00:17.820
+The tickets show what it missed.
+
+00:00:17.820 --> 00:00:22.060
+Share a check another team can repeat,
+and say exactly what it proved.
+
+00:00:22.060 --> 00:00:24.500
+The reviewer asked about double bookings.
+
+00:00:24.500 --> 00:00:26.960
+Someone replied that the test passed.
+
+00:00:26.960 --> 00:00:30.060
+Ask the person who ran it, “What did you try?”
+
+00:00:30.060 --> 00:00:32.300
+“I booked the seat, then tried again.”
+
+00:00:32.300 --> 00:00:36.520
+So ask, “Had the first booking
+finished when the second one started?”
+
+00:00:36.520 --> 00:00:37.700
+“Yes.”
+
+00:00:37.700 --> 00:00:41.040
+Note who confirmed that and link to their reply.
+
+00:00:41.040 --> 00:00:44.960
+The test covered one request after another.
+
+00:00:44.960 --> 00:00:47.660
+Try sending both requests at once.
+
+00:00:47.660 --> 00:00:51.320
+This time the test fails because two tickets come back.
+
+00:00:51.320 --> 00:00:54.340
+Fix the code and run the same test again.
+
+00:00:54.340 --> 00:00:56.880
+Now only one booking succeeds.
+
+00:00:56.880 --> 00:01:00.780
+Keep the review record, but
+change what you accept as proof.
+
+00:01:00.780 --> 00:01:05.660
+Make that test part of the checks
+before you take on more work.
+
+00:01:05.660 --> 00:01:08.180
+Can you say the team ships fewer bugs now?
+
+00:01:08.180 --> 00:01:10.780
+You have no earlier figures to compare with.
+
+00:01:10.780 --> 00:01:14.140
+One double booking disproves “it never happens.”
+
+00:01:14.140 --> 00:01:17.660
+One passing test tells you what worked in that test.
+
+00:01:17.660 --> 00:01:21.380
+When you share this, describe
+your team and the booking system.
+
+00:01:21.380 --> 00:01:25.820
+Include the exact test with fictional
+data and remove private details.
+
+00:01:25.820 --> 00:01:29.240
+Show both runs and say where the evidence stops.
+
+00:01:29.240 --> 00:01:33.320
+Two requests for the same seat,
+and this time, one ticket.

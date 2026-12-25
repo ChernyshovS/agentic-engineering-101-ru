@@ -1,0 +1,101 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.560
+One contract for every agent.
+
+00:00:06.560 --> 00:00:11.980
+Codex and many other agents read an
+instruction file called AGENTS.md.
+
+00:00:11.980 --> 00:00:14.760
+Claude Code reads CLAUDE.md.
+
+00:00:14.760 --> 00:00:18.820
+So the contract lives in one place, AGENTS.md.
+
+00:00:18.820 --> 00:00:23.520
+CLAUDE.md just imports it, plus
+anything only Claude Code needs.
+
+00:00:23.520 --> 00:00:27.920
+Every tool gets the same rules,
+and you change them once.
+
+00:00:27.920 --> 00:00:33.220
+It holds what the agent can't work out from
+the code, and points to everything else.
+
+00:00:33.220 --> 00:00:35.020
+First, where to start:
+
+00:00:35.020 --> 00:00:39.720
+ACTIVE, the file with the work in flight,
+and the folder of decision records.
+
+00:00:39.720 --> 00:00:40.800
+Then a map:
+
+00:00:40.800 --> 00:00:43.300
+where things live, one line each.
+
+00:00:43.300 --> 00:00:46.280
+The commands to run the project and its tests.
+
+00:00:46.280 --> 00:00:48.700
+The rules a change must follow.
+
+00:00:48.700 --> 00:00:51.420
+And what done means here.
+
+00:00:51.420 --> 00:00:52.780
+What stays out:
+
+00:00:52.780 --> 00:00:57.960
+file-by-file descriptions, and rules
+a linter or the tests already check.
+
+00:00:57.960 --> 00:01:01.380
+Anything that changes every week goes in ACTIVE.
+
+00:01:01.380 --> 00:01:04.880
+Long explanations of why go in a decision record.
+
+00:01:04.880 --> 00:01:06.960
+For each line, one test:
+
+00:01:06.960 --> 00:01:09.820
+would removing it make the agent get something wrong?
+
+00:01:09.820 --> 00:01:11.800
+If not, cut it.
+
+00:01:11.800 --> 00:01:16.600
+Every rule added just in case
+dilutes the ones that matter.
+
+00:01:16.600 --> 00:01:22.620
+In Claude Code, splitting a long file into five
+and importing them doesn't make it cheaper.
+
+00:01:22.620 --> 00:01:26.240
+Every imported file loads when the session starts.
+
+00:01:26.240 --> 00:01:29.200
+In Codex, a long file has another problem:
+
+00:01:29.200 --> 00:01:32.780
+past a size limit, the rest isn't loaded at all.
+
+00:01:32.780 --> 00:01:38.140
+So keep it a short map, and let the
+details load only when a task needs them.
+
+00:01:38.140 --> 00:01:41.020
+Let the agent draft it, then check it:
+
+00:01:41.020 --> 00:01:43.280
+run every command it lists.
+
+00:01:43.280 --> 00:01:48.840
+If it invents one your project doesn't have,
+tell it in one sentence and let it fix the file.

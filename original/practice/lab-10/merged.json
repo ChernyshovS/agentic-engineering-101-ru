@@ -1,0 +1,587 @@
+[
+  {
+    "number": 346,
+    "title": "Docs: import",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "docs-import",
+    "additions": 55,
+    "deletions": 1,
+    "createdAt": "2026-11-15T16:00:00Z",
+    "mergedAt": "2026-11-16T09:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 348,
+    "title": "Fix typo in the club invite message",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "fix-invite-typo",
+    "additions": 2,
+    "deletions": 2,
+    "createdAt": "2026-11-16T10:00:00Z",
+    "mergedAt": "2026-11-17T12:00:00Z",
+    "body": "Typo from #308."
+  },
+  {
+    "number": 349,
+    "title": "Clubs: reading pace chart, weekly view",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "pace-weekly",
+    "additions": 140,
+    "deletions": 12,
+    "createdAt": "2026-11-17T13:15:00Z",
+    "mergedAt": "2026-11-18T10:15:00Z",
+    "body": ""
+  },
+  {
+    "number": 350,
+    "title": "Docs: cut AGENTS.md down to a map",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "agents-map",
+    "additions": 310,
+    "deletions": 852,
+    "createdAt": "2026-11-18T08:10:00Z",
+    "mergedAt": "2026-11-19T14:10:00Z",
+    "body": "Week 1 of my 30-day plan. The detail moved to kb/."
+  },
+  {
+    "number": 351,
+    "title": "Reminders: quiet hours",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "quiet-hours",
+    "additions": 180,
+    "deletions": 8,
+    "createdAt": "2026-11-18T13:40:00Z",
+    "mergedAt": "2026-11-19T16:40:00Z",
+    "body": ""
+  },
+  {
+    "number": 352,
+    "title": "Add kb/ACTIVE.md and three decision records",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "kb-active",
+    "additions": 118,
+    "deletions": 0,
+    "createdAt": "2026-11-19T13:30:00Z",
+    "mergedAt": "2026-11-20T11:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 353,
+    "title": "Stats: books per author",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "stats-authors",
+    "additions": 95,
+    "deletions": 4,
+    "createdAt": "2026-11-19T09:05:00Z",
+    "mergedAt": "2026-11-20T15:05:00Z",
+    "body": ""
+  },
+  {
+    "number": 354,
+    "title": "Add scripts/gate.sh and document it in AGENTS.md",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "gate-command",
+    "additions": 41,
+    "deletions": 3,
+    "createdAt": "2026-11-23T10:00:00Z",
+    "mergedAt": "2026-11-24T14:00:00Z",
+    "body": "Week 2 of my 30-day plan."
+  },
+  {
+    "number": 355,
+    "title": "Clubs: pin a book",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "club-pin",
+    "additions": 88,
+    "deletions": 3,
+    "createdAt": "2026-11-23T15:20:00Z",
+    "mergedAt": "2026-11-24T11:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 356,
+    "title": "Add a Stop hook that runs the gate",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "stop-hook",
+    "additions": 36,
+    "deletions": 2,
+    "createdAt": "2026-11-24T14:20:00Z",
+    "mergedAt": "2026-11-25T10:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 357,
+    "title": "Permissions: deny secrets and force-push",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "permissions",
+    "additions": 24,
+    "deletions": 1,
+    "createdAt": "2026-11-24T10:00:00Z",
+    "mergedAt": "2026-11-25T17:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 358,
+    "title": "Fix reminder sent twice after a restart (regression from #351)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "fix-reminder-twice",
+    "additions": 32,
+    "deletions": 9,
+    "createdAt": "2026-11-25T10:30:00Z",
+    "mergedAt": "2026-11-25T15:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 359,
+    "title": "Tests: messy Goodreads export fixture",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "messy-fixture",
+    "additions": 210,
+    "deletions": 0,
+    "createdAt": "2026-11-24T17:10:00Z",
+    "mergedAt": "2026-11-25T18:10:00Z",
+    "body": ""
+  },
+  {
+    "number": 360,
+    "title": "Docs: clubs FAQ",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "docs-clubs-faq",
+    "additions": 70,
+    "deletions": 0,
+    "createdAt": "2026-11-26T12:00:00Z",
+    "mergedAt": "2026-11-27T12:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 361,
+    "title": "Tags: merge two tags",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "tags-merge",
+    "additions": 120,
+    "deletions": 14,
+    "createdAt": "2026-11-30T09:00:00Z",
+    "mergedAt": "2026-12-01T15:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 362,
+    "title": "List: sort by date finished",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "list-sort",
+    "additions": 64,
+    "deletions": 6,
+    "createdAt": "2026-12-01T12:00:00Z",
+    "mergedAt": "2026-12-02T10:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 363,
+    "title": "Clubs: member roles (part 1 of 2)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "club-roles-1",
+    "additions": 230,
+    "deletions": 18,
+    "createdAt": "2026-12-01T13:00:00Z",
+    "mergedAt": "2026-12-02T16:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 364,
+    "title": "Clubs: remove a member",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "club-remove-member",
+    "additions": 150,
+    "deletions": 10,
+    "createdAt": "2026-12-01T15:30:00Z",
+    "mergedAt": "2026-12-02T17:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 365,
+    "title": "Import: skip blank rows",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "import-blank-rows",
+    "additions": 38,
+    "deletions": 4,
+    "createdAt": "2026-12-02T07:00:00Z",
+    "mergedAt": "2026-12-03T12:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 366,
+    "title": "Stats: reading streak",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "stats-streak",
+    "additions": 142,
+    "deletions": 7,
+    "createdAt": "2026-12-02T07:30:00Z",
+    "mergedAt": "2026-12-03T18:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 367,
+    "title": "Export: club reading list as Markdown",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "export-club-list",
+    "additions": 98,
+    "deletions": 5,
+    "createdAt": "2026-12-02T19:00:00Z",
+    "mergedAt": "2026-12-04T09:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 368,
+    "title": "Fix club pace chart for a club with one member (bug from #349)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "fix-pace-one-member",
+    "additions": 28,
+    "deletions": 6,
+    "createdAt": "2026-12-04T04:30:00Z",
+    "mergedAt": "2026-12-04T10:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 369,
+    "title": "Clubs: member roles (part 2 of 2)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "club-roles-2",
+    "additions": 190,
+    "deletions": 22,
+    "createdAt": "2026-12-02T22:00:00Z",
+    "mergedAt": "2026-12-04T15:00:00Z",
+    "body": "Second slice, as planned in #363."
+  },
+  {
+    "number": 370,
+    "title": "Reminders: snooze",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "reminders-snooze",
+    "additions": 110,
+    "deletions": 9,
+    "createdAt": "2026-12-02T21:30:00Z",
+    "mergedAt": "2026-12-04T17:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 371,
+    "title": "Stats: export as CSV",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "stats-csv",
+    "additions": 160,
+    "deletions": 8,
+    "createdAt": "2026-12-07T08:00:00Z",
+    "mergedAt": "2026-12-07T13:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 372,
+    "title": "List: `--limit` flag",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "list-limit",
+    "additions": 42,
+    "deletions": 3,
+    "createdAt": "2026-12-07T08:30:00Z",
+    "mergedAt": "2026-12-07T15:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 373,
+    "title": "Refactor CLI argument parsing",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "cli-parser",
+    "additions": 310,
+    "deletions": 285,
+    "createdAt": "2026-12-07T09:00:00Z",
+    "mergedAt": "2026-12-07T17:00:00Z",
+    "body": "No behavior change intended."
+  },
+  {
+    "number": 374,
+    "title": "Add `shelf version --json`",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "version-json",
+    "additions": 26,
+    "deletions": 2,
+    "createdAt": "2026-12-08T08:00:00Z",
+    "mergedAt": "2026-12-08T11:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 375,
+    "title": "Clubs: leave a note on a book",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "club-notes",
+    "additions": 175,
+    "deletions": 11,
+    "createdAt": "2026-12-08T09:00:00Z",
+    "mergedAt": "2026-12-08T16:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 376,
+    "title": "Docs: one example for every command",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "docs-examples",
+    "additions": 240,
+    "deletions": 30,
+    "createdAt": "2026-12-08T08:30:00Z",
+    "mergedAt": "2026-12-08T17:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 377,
+    "title": "Tests: cover the empty shelf in `list` and `stats`",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "tests-empty-shelf",
+    "additions": 88,
+    "deletions": 0,
+    "createdAt": "2026-12-09T08:00:00Z",
+    "mergedAt": "2026-12-09T12:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 378,
+    "title": "Reminders: snooze from the digest",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "digest-snooze",
+    "additions": 96,
+    "deletions": 7,
+    "createdAt": "2026-12-09T09:30:00Z",
+    "mergedAt": "2026-12-09T16:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 379,
+    "title": "Add shell completion for bash",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "bash-completion",
+    "additions": 205,
+    "deletions": 0,
+    "createdAt": "2026-12-09T08:00:00Z",
+    "mergedAt": "2026-12-09T18:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 380,
+    "title": "Rename store helpers for consistency",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "store-rename",
+    "additions": 120,
+    "deletions": 118,
+    "createdAt": "2026-12-10T08:00:00Z",
+    "mergedAt": "2026-12-10T13:00:00Z",
+    "body": "No behavior change."
+  },
+  {
+    "number": 381,
+    "title": "Tags: bulk add",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "tags-bulk",
+    "additions": 134,
+    "deletions": 9,
+    "createdAt": "2026-12-10T09:00:00Z",
+    "mergedAt": "2026-12-10T15:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 382,
+    "title": "Stats: `--year` flag",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "stats-year",
+    "additions": 58,
+    "deletions": 4,
+    "createdAt": "2026-12-10T09:00:00Z",
+    "mergedAt": "2026-12-10T17:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 383,
+    "title": "Export: `--output` flag",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "export-output",
+    "additions": 47,
+    "deletions": 5,
+    "createdAt": "2026-12-10T20:00:00Z",
+    "mergedAt": "2026-12-11T07:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 384,
+    "title": "Clubs: reading list by month",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "club-month-list",
+    "additions": 150,
+    "deletions": 12,
+    "createdAt": "2026-12-10T20:30:00Z",
+    "mergedAt": "2026-12-11T08:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 385,
+    "title": "Docs: stats CSV",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "docs-stats-csv",
+    "additions": 40,
+    "deletions": 2,
+    "createdAt": "2026-12-13T15:00:00Z",
+    "mergedAt": "2026-12-14T11:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 386,
+    "title": "Tags: bulk add from a file",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "headRefName": "tags-bulk-file",
+    "additions": 90,
+    "deletions": 6,
+    "createdAt": "2026-12-14T12:00:00Z",
+    "mergedAt": "2026-12-15T10:00:00Z",
+    "body": "Second slice of #381, as planned."
+  },
+  {
+    "number": 387,
+    "title": "Revert \"Add shell completion for bash\" (#379)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "revert-379",
+    "additions": 0,
+    "deletions": 205,
+    "createdAt": "2026-12-15T11:30:00Z",
+    "mergedAt": "2026-12-15T12:30:00Z",
+    "body": "The completion script broke `shelf` for anyone on zsh. Reverting until it is tested there."
+  },
+  {
+    "number": 388,
+    "title": "Fix `--year` counting a book finished on 1 January twice (regression from #382)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "fix-year-boundary",
+    "additions": 14,
+    "deletions": 6,
+    "createdAt": "2026-12-16T07:30:00Z",
+    "mergedAt": "2026-12-16T10:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 389,
+    "title": "Fix `shelf add` exit code after the parser refactor (regression from #373)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "fix-add-exit-code",
+    "additions": 22,
+    "deletions": 9,
+    "createdAt": "2026-12-16T11:00:00Z",
+    "mergedAt": "2026-12-16T16:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 390,
+    "title": "Fix `--output` overwriting an existing file without asking (bug from #383)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "fix-output-overwrite",
+    "additions": 31,
+    "deletions": 5,
+    "createdAt": "2026-12-17T06:00:00Z",
+    "mergedAt": "2026-12-17T10:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 391,
+    "title": "Reminders: digest on Mondays",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "headRefName": "digest-monday",
+    "additions": 77,
+    "deletions": 5,
+    "createdAt": "2026-12-17T11:00:00Z",
+    "mergedAt": "2026-12-18T15:00:00Z",
+    "body": ""
+  }
+]

@@ -1,0 +1,9 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; connect-src 'none'; img-src 'self' file: data:; media-src 'self' file: blob:; style-src 'self' file: 'unsafe-inline'; object-src 'none'; base-uri 'none'"><title>Agentic Engineering 101</title><link rel="stylesheet" href="style.css"></head>
+<body><aside><a class="brand" href="#00-start"><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#d2f581" d="M1 21 20 2h13L14 21zm6 17 19-19h13L20 38z"/></svg><span>Agentic<br>Engineering <em>101</em></span></a>
+<div class="progress"><div class="row"><small>ПРОГРЕСС</small><span id="score"></span></div><progress max="33" value="0"></progress></div>
+<button id="find">⌕　Поиск по курсу <kbd>Ctrl K</kbd></button>
+<nav id="nav"></nav><div class="lower"><a href="#library">▤　Справочники и Shelf</a><a href="#about">ⓘ　О курсе и прогрессе</a></div></aside>
+<main><header><button id="menu" aria-label="Меню">☰</button><span id="crumb"></span><span class="space"></span><button id="lang" title="Язык материалов">RU / EN</button><button id="note">Заметки</button></header>
+<div id="view"></div></main>
+<dialog id="modal"><div class="row"><h2 id="modalTitle"></h2><button id="close" aria-label="Закрыть">✕</button></div><section id="pop"></section></dialog><div id="toast" role="status"></div>
+<script src="data.js"></script><script src="ui.js"></script></body></html>

@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.320
+What makes a rule stick?
+
+00:00:06.320 --> 00:00:10.100
+Your teammate always checks
+a change before it goes live.
+
+00:00:10.100 --> 00:00:13.420
+A new hire sees the finished work and misses the check.
+
+00:00:13.420 --> 00:00:15.660
+Show them how you do it and why.
+
+00:00:15.660 --> 00:00:19.640
+Then put the practice in a shared
+agreement, reviewed like code.
+
+00:00:19.640 --> 00:00:23.600
+For every rule, ask what would
+stop someone breaking it tomorrow.
+
+00:00:23.600 --> 00:00:27.460
+A setting can keep a bot from
+pushing to a protected branch.
+
+00:00:27.460 --> 00:00:33.280
+If a commit requires an Assisted-by line to
+credit an agent, a check can catch a missing line.
+
+00:00:33.280 --> 00:00:36.280
+Try it on a commit with that line and one without it.
+
+00:00:36.280 --> 00:00:38.300
+Only the second should fail.
+
+00:00:38.300 --> 00:00:42.420
+A person still has to judge whether
+the author understands the change.
+
+00:00:42.420 --> 00:00:47.140
+Have agents sign their posts so readers
+know who wrote them and on whose behalf.
+
+00:00:47.140 --> 00:00:51.860
+Anything they write that goes outside the
+team needs explicit human approval first.
+
+00:00:51.860 --> 00:00:56.000
+For a production change, an agent
+can prepare and explain the command.
+
+00:00:56.000 --> 00:00:58.340
+A human reviews and runs it.
+
+00:00:58.340 --> 00:01:02.100
+Keep credentials that can change
+production out of the agent's reach.
+
+00:01:02.100 --> 00:01:05.380
+What if your agreement depends
+on a decision you can't make?
+
+00:01:05.380 --> 00:01:09.780
+Say a bot needs a new identity before
+it can safely sort public issues.
+
+00:01:09.780 --> 00:01:11.520
+Give your lead a choice.
+
+00:01:11.520 --> 00:01:15.100
+Option A is a dedicated account with limited access.
+
+00:01:15.100 --> 00:01:18.060
+Option B is to keep sorting by hand.
+
+00:01:18.060 --> 00:01:23.980
+Recommend the account so the team can automate
+the work without exposing private projects.
+
+00:01:23.980 --> 00:01:26.087
+Explain why it matters now.
+
+00:01:26.087 --> 00:01:29.020
+The bot has to stay off until access is settled.
+
+00:01:29.020 --> 00:01:31.233
+Tell your lead what happens meanwhile.
+
+00:01:31.233 --> 00:01:34.220
+Until you decide, I'll sort new issues by hand.
+
+00:01:34.220 --> 00:01:37.340
+Mark the decision as open until your lead replies.
+
+00:01:37.340 --> 00:01:40.780
+Check the agreement against
+what the team can enforce today.

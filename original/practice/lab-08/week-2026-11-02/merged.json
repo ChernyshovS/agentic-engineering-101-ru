@@ -1,0 +1,409 @@
+[
+  {
+    "number": 302,
+    "title": "Clubs: add `shelf club create`",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 210,
+    "deletions": 6,
+    "mergedAt": "2026-10-27T09:40:00Z",
+    "body": ""
+  },
+  {
+    "number": 303,
+    "title": "Clubs: list members",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 95,
+    "deletions": 4,
+    "mergedAt": "2026-10-27T15:12:00Z",
+    "body": ""
+  },
+  {
+    "number": 305,
+    "title": "Export: Markdown table",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 180,
+    "deletions": 9,
+    "mergedAt": "2026-10-29T10:05:00Z",
+    "body": ""
+  },
+  {
+    "number": 306,
+    "title": "Docs: club quickstart",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 70,
+    "deletions": 0,
+    "mergedAt": "2026-10-30T11:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 308,
+    "title": "Clubs: join with an invite code",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 230,
+    "deletions": 14,
+    "mergedAt": "2026-10-31T16:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 310,
+    "title": "Stats: books per month",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 140,
+    "deletions": 5,
+    "mergedAt": "2026-11-01T23:41:00Z",
+    "body": ""
+  },
+  {
+    "number": 309,
+    "title": "Tags: storage (part 1 of 2)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 180,
+    "deletions": 12,
+    "mergedAt": "2026-11-02T09:12:00Z",
+    "body": "First half of C1. The CLI comes in part 2, as planned in the issue."
+  },
+  {
+    "number": 311,
+    "title": "Fix export header order (regression from #305)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 14,
+    "deletions": 6,
+    "mergedAt": "2026-11-02T11:40:00Z",
+    "body": "The Markdown export from #305 put Author before Title."
+  },
+  {
+    "number": 312,
+    "title": "Add `shelf export --format csv`",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 240,
+    "deletions": 8,
+    "mergedAt": "2026-11-03T08:55:00Z",
+    "body": ""
+  },
+  {
+    "number": 313,
+    "title": "Clubs: show who is reading what",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 310,
+    "deletions": 22,
+    "mergedAt": "2026-11-03T10:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 314,
+    "title": "Docs: tags and export",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 64,
+    "deletions": 3,
+    "mergedAt": "2026-11-03T15:02:00Z",
+    "body": ""
+  },
+  {
+    "number": 315,
+    "title": "Tags: CLI (part 2 of 2)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 205,
+    "deletions": 18,
+    "mergedAt": "2026-11-04T09:30:00Z",
+    "body": "Second half of C1, as planned in the issue."
+  },
+  {
+    "number": 317,
+    "title": "Clubs: next book vote",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 420,
+    "deletions": 35,
+    "mergedAt": "2026-11-04T12:11:00Z",
+    "body": ""
+  },
+  {
+    "number": 318,
+    "title": "Club shelves: share one shelf file between members",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 2950,
+    "deletions": 310,
+    "mergedAt": "2026-11-04T16:45:00Z",
+    "body": ""
+  },
+  {
+    "number": 320,
+    "title": "Stats: finished this year",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 130,
+    "deletions": 4,
+    "mergedAt": "2026-11-04T17:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 321,
+    "title": "List: filter by tag",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 88,
+    "deletions": 9,
+    "mergedAt": "2026-11-05T09:05:00Z",
+    "body": ""
+  },
+  {
+    "number": 322,
+    "title": "Reminders: `shelf remind`",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 350,
+    "deletions": 12,
+    "mergedAt": "2026-11-05T11:32:00Z",
+    "body": ""
+  },
+  {
+    "number": 324,
+    "title": "Validate ISBN on add",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 75,
+    "deletions": 2,
+    "mergedAt": "2026-11-05T14:48:00Z",
+    "body": ""
+  },
+  {
+    "number": 327,
+    "title": "Revert \"Add `shelf export --format csv`\" (#312)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 8,
+    "deletions": 240,
+    "mergedAt": "2026-11-05T16:10:00Z",
+    "body": "The CSV export wrote unquoted commas. Reverting until it is fixed."
+  },
+  {
+    "number": 325,
+    "title": "Refactor store locking",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 160,
+    "deletions": 140,
+    "mergedAt": "2026-11-06T08:40:00Z",
+    "body": ""
+  },
+  {
+    "number": 328,
+    "title": "Clubs: leave a club",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 96,
+    "deletions": 5,
+    "mergedAt": "2026-11-06T10:15:00Z",
+    "body": ""
+  },
+  {
+    "number": 329,
+    "title": "Import from Goodreads CSV",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 640,
+    "deletions": 20,
+    "mergedAt": "2026-11-06T15:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 330,
+    "title": "Reminders: weekly digest",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 280,
+    "deletions": 16,
+    "mergedAt": "2026-11-07T09:22:00Z",
+    "body": ""
+  },
+  {
+    "number": 332,
+    "title": "Stats: pages read",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 110,
+    "deletions": 7,
+    "mergedAt": "2026-11-07T11:05:00Z",
+    "body": ""
+  },
+  {
+    "number": 333,
+    "title": "Add `shelf export --format csv`, second attempt",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 265,
+    "deletions": 10,
+    "mergedAt": "2026-11-07T14:40:00Z",
+    "body": ""
+  },
+  {
+    "number": 335,
+    "title": "Docs: reminders",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 40,
+    "deletions": 2,
+    "mergedAt": "2026-11-08T10:12:00Z",
+    "body": ""
+  },
+  {
+    "number": 334,
+    "title": "Clubs: archive a finished book",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 120,
+    "deletions": 9,
+    "mergedAt": "2026-11-08T22:58:00Z",
+    "body": ""
+  },
+  {
+    "number": 336,
+    "title": "Fix data loss when two members save at once (regression from #318)",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 85,
+    "deletions": 30,
+    "mergedAt": "2026-11-09T10:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 337,
+    "title": "Clubs: reading pace chart",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 260,
+    "deletions": 8,
+    "mergedAt": "2026-11-09T14:05:00Z",
+    "body": ""
+  },
+  {
+    "number": 338,
+    "title": "Rename lock helper",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 22,
+    "deletions": 22,
+    "mergedAt": "2026-11-10T09:15:00Z",
+    "body": "Cleanup after #325. No behavior change."
+  },
+  {
+    "number": 339,
+    "title": "Tags: rename a tag",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 110,
+    "deletions": 6,
+    "mergedAt": "2026-11-10T13:40:00Z",
+    "body": ""
+  },
+  {
+    "number": 341,
+    "title": "Reminders: handle an empty shelf",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 28,
+    "deletions": 3,
+    "mergedAt": "2026-11-11T09:00:00Z",
+    "body": "`shelf remind` raised IndexError on an empty shelf, reported the day after #322 shipped. This fixes it and adds the missing test."
+  },
+  {
+    "number": 342,
+    "title": "Clubs: export the club reading list",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 190,
+    "deletions": 11,
+    "mergedAt": "2026-11-12T11:20:00Z",
+    "body": ""
+  },
+  {
+    "number": 344,
+    "title": "Fix stats year boundary (bug from #320)",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 19,
+    "deletions": 7,
+    "mergedAt": "2026-11-13T18:00:00Z",
+    "body": ""
+  },
+  {
+    "number": 345,
+    "title": "Import: Goodreads shelves as tags",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 150,
+    "deletions": 9,
+    "mergedAt": "2026-11-14T10:45:00Z",
+    "body": "Next slice of the import, as planned."
+  },
+  {
+    "number": 346,
+    "title": "Docs: import",
+    "author": {
+      "login": "lena-ortiz"
+    },
+    "additions": 55,
+    "deletions": 1,
+    "mergedAt": "2026-11-16T09:30:00Z",
+    "body": ""
+  },
+  {
+    "number": 348,
+    "title": "Fix typo in the club invite message",
+    "author": {
+      "login": "tomas-ferrer"
+    },
+    "additions": 2,
+    "deletions": 2,
+    "mergedAt": "2026-11-17T12:00:00Z",
+    "body": "Typo from #308."
+  }
+]

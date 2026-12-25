@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.080
+The chatbot ceiling
+
+00:00:06.080 --> 00:00:10.100
+Think of an engineer who adopted
+a coding agent six months ago.
+
+00:00:10.100 --> 00:00:11.940
+The first weeks were exciting:
+
+00:00:11.940 --> 00:00:15.440
+boilerplate vanished and small bugs took minutes.
+
+00:00:15.440 --> 00:00:17.740
+Then progress flattened.
+
+00:00:17.740 --> 00:00:22.320
+Today they open a new window and paste
+the same paragraph of project background.
+
+00:00:22.320 --> 00:00:28.460
+They run the tests themselves, because the last time
+the agent said “all tests pass”, it hadn't run them.
+
+00:00:28.460 --> 00:00:30.280
+They feel faster.
+
+00:00:30.280 --> 00:00:32.760
+They aren't sure they are.
+
+00:00:32.760 --> 00:00:36.500
+No better model or cleverer prompt fixes that.
+
+00:00:36.500 --> 00:00:39.260
+What's missing is outside the prompt box:
+
+00:00:39.260 --> 00:00:43.900
+a place where project knowledge lives, a
+way for the agent to check its own work,
+
+00:00:43.900 --> 00:00:50.980
+work split so several tasks run at once, and
+review that doesn't depend on reading every line.
+
+00:00:50.980 --> 00:00:55.800
+Many engineers who adopt an agent
+stay at the chatbot stage for a while.
+
+00:00:55.800 --> 00:00:57.460
+It isn't laziness.
+
+00:00:57.460 --> 00:01:02.280
+The chatbot stage pays off quickly, so
+nothing hurts enough to push further.
+
+00:01:02.280 --> 00:01:05.700
+Every next step changes something outside the prompt.
+
+00:01:05.700 --> 00:01:10.740
+Each one feels like overhead the week
+you add it, and pays off weeks later.
+
+00:01:10.740 --> 00:01:13.680
+Those who make those changes compound.
+
+00:01:13.680 --> 00:01:16.640
+Corrections become rules in an instruction file,
+
+00:01:16.640 --> 00:01:22.220
+repeated checks become scripts the agent
+runs, repeated workflows become skills.
+
+00:01:22.220 --> 00:01:27.880
+Their setup improves every week, while a
+chatbot session starts from zero every time.
+
+00:01:27.880 --> 00:01:32.200
+That is why the gap widens
+instead of closing on its own.
+
+00:01:32.200 --> 00:01:34.360
+The flip side is encouraging:
+
+00:01:34.360 --> 00:01:40.300
+each of those changes is small and learnable,
+so the gap also closes quickly once you start.
+
+00:01:40.300 --> 00:01:42.900
+The rest of this course shows you the order.

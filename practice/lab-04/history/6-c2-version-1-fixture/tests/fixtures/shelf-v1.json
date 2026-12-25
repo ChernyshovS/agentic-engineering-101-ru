@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "status": "done",
+    "added_at": "2026-10-04T18:20:11+00:00",
+    "finished_at": "2026-11-12T21:03:40+00:00"
+  },
+  {
+    "id": 2,
+    "title": "Kindred",
+    "author": "Octavia E. Butler",
+    "status": "reading",
+    "added_at": "2026-10-04T18:21:02+00:00",
+    "finished_at": null
+  }
+]

@@ -1,0 +1,56 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.320
+Why are there three doors?
+
+00:00:06.320 --> 00:00:10.120
+Imagine three teams checking
+whether a sign-in link has expired.
+
+00:00:10.120 --> 00:00:14.000
+Each change passed review, but
+each team wrote its own check.
+
+00:00:14.000 --> 00:00:17.460
+Now a change to the time limit needs three edits.
+
+00:00:17.460 --> 00:00:22.080
+Miss one and the same link works at
+one door after another has closed.
+
+00:00:22.080 --> 00:00:25.440
+To spot this kind of drift, review the whole system.
+
+00:00:25.440 --> 00:00:28.540
+Write down the design where agents can find it.
+
+00:00:28.540 --> 00:00:31.420
+Here, every door should call the same check.
+
+00:00:31.420 --> 00:00:35.440
+Each week, have a fresh session
+compare the code with that design.
+
+00:00:35.440 --> 00:00:41.180
+A person decides what to fix, which exceptions
+to accept and when to change the design.
+
+00:00:41.180 --> 00:00:46.620
+If one door really needs a shorter limit, record
+why and pass that limit to the shared check.
+
+00:00:46.620 --> 00:00:49.980
+Add a guard that rejects direct calls to the old checks.
+
+00:00:49.980 --> 00:00:54.280
+Show a teammate how to add a door through
+the shared check and why it matters.
+
+00:00:54.280 --> 00:00:57.140
+Put the rule through a reviewed pull request.
+
+00:00:57.140 --> 00:01:00.560
+A month later, look at the next door someone else added.
+
+00:01:00.560 --> 00:01:02.480
+Did they use the shared check?

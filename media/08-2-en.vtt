@@ -1,0 +1,98 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.640
+Did the extra spend pay off?
+
+00:00:06.640 --> 00:00:11.940
+Imagine your weekly AI bill jumps from one
+hundred forty dollars to one hundred eighty.
+
+00:00:11.940 --> 00:00:16.500
+Before you cut back, check how much work
+held up and how much of your time it took.
+
+00:00:16.500 --> 00:00:19.580
+In the first week, you merged ten pull requests.
+
+00:00:19.580 --> 00:00:24.380
+Divide the week's spend by ten and you
+get fourteen dollars per merged PR.
+
+00:00:24.380 --> 00:00:27.580
+Three needed a fix or a revert within seven days.
+
+00:00:27.580 --> 00:00:31.000
+Three out of ten makes your rework rate thirty percent.
+
+00:00:31.000 --> 00:00:33.780
+That leaves seven merges without rework.
+
+00:00:33.780 --> 00:00:37.220
+Divide the same bill by seven
+for the net cost per merge.
+
+00:00:37.220 --> 00:00:38.780
+That's twenty dollars.
+
+00:00:38.780 --> 00:00:41.360
+The next week you merged eighteen.
+
+00:00:41.360 --> 00:00:46.060
+At one hundred eighty dollars, that
+works out to ten dollars per merged PR.
+
+00:00:46.060 --> 00:00:49.880
+Two out of eighteen needed rework, about eleven percent.
+
+00:00:49.880 --> 00:00:51.860
+That leaves sixteen.
+
+00:00:51.860 --> 00:00:58.500
+Even with the bigger bill, each net merge now
+costs eleven dollars and twenty-five cents.
+
+00:00:58.500 --> 00:01:00.780
+But did you spend longer reviewing?
+
+00:01:00.780 --> 00:01:05.440
+Ask reviewers for five timed examples
+of merged PRs from each week.
+
+00:01:05.440 --> 00:01:09.900
+Count the minutes spent reading,
+deciding and unblocking each one.
+
+00:01:09.900 --> 00:01:11.480
+Leave out guesses.
+
+00:01:11.480 --> 00:01:14.580
+A calendar entry can include time spent waiting.
+
+00:01:14.580 --> 00:01:16.080
+Take the average.
+
+00:01:16.080 --> 00:01:19.900
+Multiply by the number merged
+to estimate your weekly total.
+
+00:01:19.900 --> 00:01:23.580
+Here the average fell from
+twenty-five minutes to twelve.
+
+00:01:23.580 --> 00:01:29.300
+Even with eight more merges, your total fell from
+two hundred fifty minutes to two hundred sixteen.
+
+00:01:29.300 --> 00:01:33.700
+Splitting one change into tiny PRs
+can make the numbers look better too.
+
+00:01:33.700 --> 00:01:37.720
+Compare similar work in the same
+repository over several weeks.
+
+00:01:37.720 --> 00:01:39.860
+Check what got worse, too.
+
+00:01:39.860 --> 00:01:42.820
+Did you close more PRs without merging them?

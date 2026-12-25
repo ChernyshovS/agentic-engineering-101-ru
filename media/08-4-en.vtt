@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.320
+Should you start another agent?
+
+00:00:06.320 --> 00:00:09.180
+Two pull requests closed without merging.
+
+00:00:09.180 --> 00:00:12.440
+Before starting another, read why they closed.
+
+00:00:12.440 --> 00:00:16.420
+Suppose both guessed how a calendar
+service handles time zones.
+
+00:00:16.420 --> 00:00:18.080
+Both guessed wrong.
+
+00:00:18.080 --> 00:00:21.340
+Send one agent to check a real response first.
+
+00:00:21.340 --> 00:00:26.680
+Once you know how dates work, the calendar view and
+the reminder email can move forward in parallel.
+
+00:00:26.680 --> 00:00:29.800
+Each can be tested on its own.
+
+00:00:29.800 --> 00:00:34.660
+What if those two branches collided
+because both rewrote the same date parser?
+
+00:00:34.660 --> 00:00:38.080
+Next time, you can still write both changes in parallel.
+
+00:00:38.080 --> 00:00:41.780
+Agree on the merge order first
+and put it in both issues.
+
+00:00:41.780 --> 00:00:47.580
+Once the first change lands, bring the updated code
+into the second branch, adapt it and test again.
+
+00:00:47.580 --> 00:00:52.407
+To find a single failing request in a
+long log, ask a subagent for a summary.
+
+00:00:52.407 --> 00:00:55.313
+A fast model can handle that
+if its summaries are accurate.
+
+00:00:55.313 --> 00:01:00.120
+The log stays out of your main conversation,
+even if total token use goes up.
+
+00:01:00.120 --> 00:01:04.240
+For a change you'll steer through to a
+pull request, use a separate session.
+
+00:01:04.240 --> 00:01:07.000
+Start with your strongest model for planning and review.
+
+00:01:07.000 --> 00:01:10.300
+One mistake in the plan can spread to every branch.
+
+00:01:10.300 --> 00:01:16.500
+With a clear plan and strong tests, try a cheaper model
+on mechanical work before deciding whether to switch.
+
+00:01:16.500 --> 00:01:20.400
+Measure the time from when a change
+is ready for review until it merges.
+
+00:01:20.400 --> 00:01:23.200
+If your review queue is full, finish what's waiting.
+
+00:01:23.200 --> 00:01:27.640
+Even if your plan has room for another agent,
+you still need time to review its work.
+
+00:01:27.640 --> 00:01:32.560
+Next week, check the wait again and count how
+many changes you dropped for the same reason.

@@ -1,0 +1,10 @@
+$ date -u
+Fri Dec  4 17:42:10 UTC 2026
+
+$ git worktree list
+/Users/tomas/code/shelf                         a41c9e2 [main]
+/Users/tomas/code/shelf-wt/cli-parser           7be02d1 [cli-parser]
+/Users/tomas/code/shelf-wt/import-blank-rows    c90f3aa [import-blank-rows]
+/Users/tomas/code/shelf-wt/list-sort            51d7e08 [list-sort]
+/Users/tomas/code/shelf-wt/stats-csv            e3a94b6 [stats-csv]
+/Users/tomas/code/shelf-wt/tags-merge           0f6b1c4 [tags-merge]

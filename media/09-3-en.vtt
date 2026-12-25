@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.840
+Who moves the card?
+
+00:00:05.840 --> 00:00:08.400
+A book club wants the club name on an export.
+
+00:00:08.400 --> 00:00:13.460
+An agent could change every row before anyone
+notices the request said in the header.
+
+00:00:13.460 --> 00:00:17.640
+Agents work in just two columns,
+Planning and In Progress.
+
+00:00:17.640 --> 00:00:20.120
+People make the decisions and move the cards.
+
+00:00:20.120 --> 00:00:24.660
+A person picks the request and names
+a human owner before an agent starts.
+
+00:00:24.660 --> 00:00:27.860
+In planning, the agent checks
+the code and writes a plan.
+
+00:00:27.860 --> 00:00:29.600
+No production code yet.
+
+00:00:29.600 --> 00:00:33.060
+If the plan puts the name on every row, send it back.
+
+00:00:33.060 --> 00:00:36.060
+It's cheaper to fix one sentence
+than a finished feature.
+
+00:00:36.060 --> 00:00:39.560
+When a human accepts the
+corrected plan, the card is ready.
+
+00:00:39.560 --> 00:00:42.200
+It can wait there until a human starts the build.
+
+00:00:42.200 --> 00:00:47.140
+Only then does the agent implement the plan,
+run the checks and open a pull request.
+
+00:00:47.140 --> 00:00:52.420
+Without an accepted plan, the agent
+should ask for plan approval and wait.
+
+00:00:52.420 --> 00:00:55.340
+An open pull request can still be in validation.
+
+00:00:55.340 --> 00:01:00.520
+A label or a separate column can show that
+checks and automated reviews are still running.
+
+00:01:00.520 --> 00:01:04.760
+Resolve the findings and run the checks
+again before you notify a human reviewer.
+
+00:01:04.760 --> 00:01:09.460
+Ask the author to explain what changed,
+why it's correct and how they verified it.
+
+00:01:09.460 --> 00:01:11.740
+If they can't, the merge waits.
+
+00:01:11.740 --> 00:01:14.020
+Agents never approve or merge.
+
+00:01:14.020 --> 00:01:17.900
+A human can send the work back or
+merge it and move the card to done.
+
+00:01:17.900 --> 00:01:21.400
+Compare a couple of board
+designs by replaying real cards.
+
+00:01:21.400 --> 00:01:25.000
+For each column, name who acts
+and what lets the card leave.
+
+00:01:25.000 --> 00:01:28.147
+Take a request that went straight
+to work with nobody assigned.
+
+00:01:28.147 --> 00:01:30.120
+Where would your board have stopped it?

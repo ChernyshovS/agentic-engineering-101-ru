@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.680
+How much to say
+
+00:00:05.680 --> 00:00:13.040
+There are two opposite pieces of advice about how
+much to say, and both are right, at different moments.
+
+00:00:13.040 --> 00:00:16.060
+Say less when you don't know what you want yet.
+
+00:00:16.060 --> 00:00:18.180
+Steinberger does it on purpose:
+
+00:00:18.180 --> 00:00:24.160
+“often I purposefully under-prompt the agent so it
+would do something that would give me new ideas.”
+
+00:00:24.160 --> 00:00:29.620
+Most of what comes back isn't useful, he
+admits, but a couple of ideas usually are.
+
+00:00:29.620 --> 00:00:31.700
+DHH makes the same point:
+
+00:00:31.700 --> 00:00:36.020
+nobody knows what software should do until they use it.
+
+00:00:36.020 --> 00:00:39.020
+Say more when the knowledge isn't in the code:
+
+00:00:39.020 --> 00:00:42.980
+decisions already made, data
+rules, security constraints,
+
+00:00:42.980 --> 00:00:46.720
+interfaces other people depend
+on, and what is out of scope.
+
+00:00:46.720 --> 00:00:50.940
+The agent can't read those in
+the repository, so it will guess.
+
+00:00:50.940 --> 00:00:54.680
+But don't dictate every step because you're the expert.
+
+00:00:54.680 --> 00:01:01.000
+The agent follows your steps, even where its own
+reading of the code would have found a better path.
+
+00:01:01.000 --> 00:01:01.960
+Discovery:
+
+00:01:01.960 --> 00:01:03.940
+you don't know what you want.
+
+00:01:03.940 --> 00:01:06.153
+Say little and ask for options:
+
+00:01:06.153 --> 00:01:09.960
+“Give me three directions, very
+different from each other.”
+
+00:01:09.960 --> 00:01:10.640
+Delivery:
+
+00:01:10.640 --> 00:01:12.980
+you know what, not how.
+
+00:01:12.980 --> 00:01:17.313
+Be precise on the outcome and the
+constraints, silent on the steps:
+
+00:01:17.313 --> 00:01:20.760
+“Calendar year in UTC, like the stored timestamps.
+
+00:01:20.760 --> 00:01:23.300
+Plain text, no flags.”
+
+00:01:23.300 --> 00:01:24.260
+Repair:
+
+00:01:24.260 --> 00:01:26.320
+it went wrong at the root.
+
+00:01:26.320 --> 00:01:29.307
+Give explicit direction, in a fresh session:
+
+00:01:29.307 --> 00:01:30.460
+“Start over.
+
+00:01:30.460 --> 00:01:32.460
+Keep storage unchanged.”

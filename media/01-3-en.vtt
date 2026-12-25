@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.020
+Your job moves.
+
+00:00:05.020 --> 00:00:07.500
+Measure the results.
+
+00:00:07.500 --> 00:00:11.720
+When agents write most of the
+code, your job doesn't disappear.
+
+00:00:11.720 --> 00:00:17.880
+It moves, from writing lines to designing
+the system and judging what it produces.
+
+00:00:17.880 --> 00:00:20.260
+Four things stay with you.
+
+00:00:20.260 --> 00:00:21.780
+Product judgment:
+
+00:00:21.780 --> 00:00:24.320
+ideas, vision and taste.
+
+00:00:24.320 --> 00:00:26.780
+Deciding what is worth building.
+
+00:00:26.780 --> 00:00:27.980
+Coherence:
+
+00:00:27.980 --> 00:00:32.760
+many changes, each reasonable alone,
+can wear down an architecture.
+
+00:00:32.760 --> 00:00:34.980
+You keep the shape of the whole.
+
+00:00:34.980 --> 00:00:36.220
+Verification:
+
+00:00:36.220 --> 00:00:39.960
+you design the checks and decide what “correct” means.
+
+00:00:39.960 --> 00:00:43.380
+And you approve each plan and each merge.
+
+00:00:43.380 --> 00:00:44.260
+Understanding:
+
+00:00:44.260 --> 00:00:47.820
+enough of it to tell when the agent is wrong.
+
+00:00:47.820 --> 00:00:55.100
+So, now that you spend more time reviewing and deciding,
+how do you know this way of working saves you time?
+
+00:00:55.100 --> 00:01:03.880
+In 2025, a METR study followed sixteen experienced
+developers, on real tasks, in code they knew well.
+
+00:01:03.880 --> 00:01:07.300
+With AI, they took 19% longer.
+
+00:01:07.300 --> 00:01:11.120
+Afterwards, they believed they had been 20% faster.
+
+00:01:11.120 --> 00:01:13.180
+Tools have improved since then.
+
+00:01:13.180 --> 00:01:15.140
+What still holds is the lesson:
+
+00:01:15.140 --> 00:01:18.860
+your feeling of speed is not evidence.
+
+00:01:18.860 --> 00:01:23.160
+Don't judge it by lines of code,
+or by how many agents you run.
+
+00:01:23.160 --> 00:01:24.900
+Look at results.
+
+00:01:24.900 --> 00:01:26.880
+Merged pull requests.
+
+00:01:26.880 --> 00:01:27.920
+Cycle time:
+
+00:01:27.920 --> 00:01:31.300
+how long a pull request takes from opening to merging.
+
+00:01:31.300 --> 00:01:32.300
+Rework:
+
+00:01:32.300 --> 00:01:37.040
+merged pull requests that needed a
+fix or a revert within seven days.
+
+00:01:37.040 --> 00:01:39.240
+Your minutes per merged pull request:
+
+00:01:39.240 --> 00:01:42.860
+the time you spend reading, deciding and unblocking.
+
+00:01:42.860 --> 00:01:45.220
+And cost per merged pull request:
+
+00:01:45.220 --> 00:01:49.380
+what you spend on AI, divided by what you merge.
+
+00:01:49.380 --> 00:01:51.520
+Start with your own minutes.
+
+00:01:51.520 --> 00:01:56.060
+Every time you explain something again,
+that's time the system didn't save you.
+
+00:01:56.060 --> 00:02:02.640
+In lab 1, decide what Shelf should do when someone adds
+the same book twice, and what output would prove it.
+
+00:02:02.640 --> 00:02:04.900
+Then hand it to a fresh session.
+
+00:02:04.900 --> 00:02:07.920
+It has never seen your chat, only the files.
+
+00:02:07.920 --> 00:02:11.120
+Try it first with only the code, then with a short note:
+
+00:02:11.120 --> 00:02:14.180
+what you decided, why, and how to check it.
+
+00:02:14.180 --> 00:02:17.680
+Let it continue, and check the
+result against your decision.
+
+00:02:17.680 --> 00:02:21.860
+Count the minutes, including the note,
+and how many times you explained again.
+
+00:02:21.860 --> 00:02:24.800
+A slower second try is a result too.
+
+00:02:24.800 --> 00:02:26.400
+That is lab 1.

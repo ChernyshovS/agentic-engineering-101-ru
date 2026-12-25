@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:05.040
+What does the ledger prove?
+
+00:00:05.040 --> 00:00:08.560
+Both reviewers flag the same
+missing due date in a reminder.
+
+00:00:08.560 --> 00:00:10.420
+Both call it a blocker.
+
+00:00:10.420 --> 00:00:13.720
+Keep both reports, but count the problem once.
+
+00:00:13.720 --> 00:00:16.280
+Before the first review, there’s no count yet.
+
+00:00:16.280 --> 00:00:21.700
+Track lines added plus lines deleted against
+the main branch, leaving out the review record.
+
+00:00:21.700 --> 00:00:24.600
+After each round, measure that same way.
+
+00:00:24.600 --> 00:00:30.380
+Count distinct problems the two reviews mark as
+blockers or as requiring a fix in this change.
+
+00:00:30.380 --> 00:00:34.900
+A teammate's separate note still needs a
+verdict, even though it doesn't enter that count.
+
+00:00:34.900 --> 00:00:39.260
+Save the original first reviews
+unchanged alongside your decision record.
+
+00:00:39.260 --> 00:00:44.480
+Log who reviewed each round and keep each
+finding linked to its source and your reason.
+
+00:00:44.480 --> 00:00:47.340
+A review posted as a comment stays there.
+
+00:00:47.340 --> 00:00:50.900
+A discussion on a line of code
+needs a reply before you resolve it.
+
+00:00:50.900 --> 00:00:55.920
+Suppose a reviewer keeps asking you to rename
+a flag your team has already settled on.
+
+00:00:55.920 --> 00:01:01.340
+If you discarded that request for the same reason
+on two different pull requests, link them both.
+
+00:01:01.340 --> 00:01:05.880
+Propose a rule to skip that suggestion in
+a separate pull request for team review.
+
+00:01:05.880 --> 00:01:08.280
+Retire the rule when it's no longer needed.
+
+00:01:08.280 --> 00:01:14.200
+Never use a deferral or a security finding
+to teach the reviewer to stay silent.
+
+00:01:14.200 --> 00:01:18.660
+Back at the library, the high-priority
+count drops from three to one.
+
+00:01:18.660 --> 00:01:20.640
+Most findings are derivative.
+
+00:01:20.640 --> 00:01:27.147
+Reviewers repeat parked requests, contradict each
+other, or assume a use case outside the stated context.
+
+00:01:27.147 --> 00:01:29.980
+Stop the fix loop, even with that drop.
+
+00:01:29.980 --> 00:01:32.060
+But the last fix broke something.
+
+00:01:32.060 --> 00:01:36.140
+Since the date was added, readers
+get two reminders for the same loan.
+
+00:01:36.140 --> 00:01:38.780
+Record why you stopped and what still breaks.
+
+00:01:38.780 --> 00:01:42.380
+Leave the pull request open
+until that regression is fixed.

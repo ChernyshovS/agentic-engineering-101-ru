@@ -1,0 +1,14 @@
+$ date -u
+Fri Dec  4 17:40:02 UTC 2026
+
+$ cat kb/ACTIVE.md
+# Active tracks
+
+One row per live track. A track leaves this file the day its pull request merges.
+
+| Track | Owner | State | Next gate |
+| --- | --- | --- | --- |
+| `stats-csv` | Tomás | in progress | `scripts/gate.sh` |
+| `cli-parser` | Tomás | in progress | `scripts/gate.sh` |
+
+Last updated: 2026-12-04.

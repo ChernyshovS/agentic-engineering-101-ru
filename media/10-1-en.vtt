@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.160
+What counts as done?
+
+00:00:06.160 --> 00:00:09.680
+A test fails, and your agent says the work is finished.
+
+00:00:09.680 --> 00:00:12.460
+You wanted that failure to block the agent.
+
+00:00:12.460 --> 00:00:14.200
+What would prove it did?
+
+00:00:14.200 --> 00:00:18.760
+Build your plan around results someone else can check.
+
+00:00:18.760 --> 00:00:22.260
+Pick one low-risk project you work on every day.
+
+00:00:22.260 --> 00:00:27.840
+In week one, write down the current work, the
+decisions behind it, and how to run the checks.
+
+00:00:27.840 --> 00:00:29.880
+Save those notes in the repository.
+
+00:00:29.880 --> 00:00:33.480
+Open a fresh session and ask
+what you're working on and why.
+
+00:00:33.480 --> 00:00:36.120
+Save its answer before you explain a thing.
+
+00:00:36.120 --> 00:00:39.280
+In week two, put the checks behind one command.
+
+00:00:39.280 --> 00:00:42.660
+Add a guard that runs it before the agent can finish.
+
+00:00:42.660 --> 00:00:46.247
+Break a test on purpose and read
+the output to the last line.
+
+00:00:46.247 --> 00:00:48.600
+The error proves the test ran.
+
+00:00:48.600 --> 00:00:52.040
+To prove the guard worked, show
+that the session couldn't finish.
+
+00:00:52.040 --> 00:00:56.140
+Get that working and check permissions
+before you start parallel work.
+
+00:00:56.140 --> 00:00:59.680
+Otherwise, each session sends you more unchecked work.
+
+00:00:59.680 --> 00:01:03.420
+In week three, give each track its own working copy.
+
+00:01:03.420 --> 00:01:06.920
+Compare the copies left at the end
+of the week with the live tracks.
+
+00:01:06.920 --> 00:01:09.180
+A finished track should be gone.
+
+00:01:09.180 --> 00:01:15.380
+In week four, link each independent review to your
+decisions and record the cost per merged pull request.
+
+00:01:15.380 --> 00:01:18.720
+Take fifteen minutes each week to check the evidence.
+
+00:01:18.720 --> 00:01:21.980
+Have your agent gather it without fixing anything.
+
+00:01:21.980 --> 00:01:25.000
+If the evidence shows the result, mark it done.
+
+00:01:25.000 --> 00:01:28.720
+A tick with incomplete evidence
+leaves the result unproven.
+
+00:01:28.720 --> 00:01:32.240
+Record missed work separately from
+work you dropped for a reason.
+
+00:01:32.240 --> 00:01:37.080
+Write your own verdict on what worked,
+what hurt, and one change for next week.

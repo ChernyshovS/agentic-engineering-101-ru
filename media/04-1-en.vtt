@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00:03.200 --> 00:00:06.640
+Every session starts from zero.
+
+00:00:06.640 --> 00:00:08.220
+Monday morning.
+
+00:00:08.220 --> 00:00:10.140
+You open a new session and type:
+
+00:00:10.140 --> 00:00:12.480
+“continue with the export work.”
+
+00:00:12.480 --> 00:00:18.660
+The agent reads the code, finds a half-finished branch,
+and proposes the design you rejected on Thursday.
+
+00:00:18.660 --> 00:00:21.640
+That rejection lived in a chat you closed.
+
+00:00:21.640 --> 00:00:25.040
+You spend twenty minutes explaining it again.
+
+00:00:25.040 --> 00:00:28.480
+Every session starts knowing nothing about your project:
+
+00:00:28.480 --> 00:00:33.100
+not your priorities, not your
+decisions, not what “done” means here.
+
+00:00:33.100 --> 00:00:35.160
+The code doesn't tell it either.
+
+00:00:35.160 --> 00:00:39.820
+So when you ask, it guesses, and
+the guesses often sound sure.
+
+00:00:39.820 --> 00:00:42.240
+A longer prompt won't fix it.
+
+00:00:42.240 --> 00:00:44.920
+A long prompt is a sign the context is missing,
+
+00:00:44.920 --> 00:00:50.080
+and with ten sessions at once,
+explaining it again becomes your ceiling.
+
+00:00:50.080 --> 00:00:52.880
+So treat it like any work you repeat by hand:
+
+00:00:52.880 --> 00:00:54.780
+build infrastructure.
+
+00:00:54.780 --> 00:00:58.440
+Versioned, shared, checked and kept up to date.
+
+00:00:58.440 --> 00:01:01.060
+That doesn't mean giving the agent everything.
+
+00:01:01.060 --> 00:01:04.160
+Every line costs tokens, and attention.
+
+00:01:04.160 --> 00:01:11.280
+The goal is the smallest context that gets the job
+done, and a new session that has all of it in seconds.
+
+00:01:11.280 --> 00:01:15.660
+Each fact goes in one of four
+layers, by the question it answers.
+
+00:01:15.660 --> 00:01:17.320
+How do we work here?
+
+00:01:17.320 --> 00:01:20.740
+The instruction files, loaded in every session.
+
+00:01:20.740 --> 00:01:22.480
+Why is it like this?
+
+00:01:22.480 --> 00:01:23.640
+The knowledge base:
+
+00:01:23.640 --> 00:01:29.020
+decisions, what you learned, and a short
+index of the work in flight, kept in git.
+
+00:01:29.020 --> 00:01:31.160
+What, when, who?
+
+00:01:31.160 --> 00:01:33.620
+The backlog, in your issue tracker.
+
+00:01:33.620 --> 00:01:35.640
+And what is true right now?
+
+00:01:35.640 --> 00:01:36.920
+The live systems:
+
+00:01:36.920 --> 00:01:40.960
+the code, CI, the state of each issue.
+
+00:01:40.960 --> 00:01:42.940
+Keep the layers apart.
+
+00:01:42.940 --> 00:01:47.880
+Copy the backlog into the knowledge
+base and you get two truths that drift.
+
+00:01:47.880 --> 00:01:49.200
+Link them instead:
+
+00:01:49.200 --> 00:01:53.880
+the decision points to the
+issue, and the issue points back.
+
+00:01:53.880 --> 00:01:59.900
+When a session answers about your priorities or
+your decisions, ask where the answer came from.
+
+00:01:59.900 --> 00:02:05.640
+If it came from nowhere, it's a guess, and
+the real answer is something only you know.
+
+00:02:05.640 --> 00:02:07.000
+Write it down once:
+
+00:02:07.000 --> 00:02:13.140
+the objective, the work in flight, each
+decision and its reason, what done means.
+
+00:02:13.140 --> 00:02:17.100
+The next session answers from your
+files, and can tell you which ones.
